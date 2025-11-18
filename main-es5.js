@@ -4332,18 +4332,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function ConfirmationModalComponent_div_0_div_10_Template(rf, ctx) {
       if (rf & 1) {
-        var _r585 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r601 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 11);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "textarea", 12);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngModelChange", function ConfirmationModalComponent_div_0_div_10_Template_textarea_ngModelChange_1_listener($event) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r585);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r601);
 
-          var ctx_r584 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+          var ctx_r600 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
-          return ctx_r584.inputText = $event;
+          return ctx_r600.inputText = $event;
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
@@ -4352,17 +4352,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r583 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r599 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngModel", ctx_r583.inputText)("placeholder", ctx_r583.placeholder);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngModel", ctx_r599.inputText)("placeholder", ctx_r599.placeholder);
       }
     }
 
     function ConfirmationModalComponent_div_0_Template(rf, ctx) {
       if (rf & 1) {
-        var _r587 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r603 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 1);
 
@@ -4379,11 +4379,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "button", 5);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ConfirmationModalComponent_div_0_Template_button_click_5_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r587);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r603);
 
-          var ctx_r586 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r602 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r586.onClose();
+          return ctx_r602.onClose();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](6, "\xD7");
@@ -4409,11 +4409,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "button", 9);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ConfirmationModalComponent_div_0_Template_button_click_12_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r587);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r603);
 
-          var ctx_r588 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r604 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r588.onClose();
+          return ctx_r604.onClose();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](13);
@@ -4423,11 +4423,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](14, "button", 10);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function ConfirmationModalComponent_div_0_Template_button_click_14_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r587);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r603);
 
-          var ctx_r589 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r605 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r589.onConfirm();
+          return ctx_r605.onConfirm();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](15);
@@ -4442,27 +4442,27 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r582 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r598 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r582.title);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r598.title);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r582.message);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r598.message);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r582.showTextarea);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r598.showTextarea);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r582.closeButtonText);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r598.closeButtonText);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r582.confirmButtonText);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r598.confirmButtonText);
       }
     }
 
@@ -4671,45 +4671,65 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     "./node_modules/@angular/common/__ivy_ngcc__/fesm2015/common.js"); // Added 'of'
 
 
-    function CustomTripDetailComponent_section_26_div_9_div_142_div_2_ng_container_3_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_button_12_Template(rf, ctx) {
+      if (rf & 1) {
+        var _r455 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 52);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_27_button_12_Template_button_click_0_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r455);
+
+          var ctx_r454 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+
+          return ctx_r454.cancelTripRequest();
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1, " Cancel ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+      }
+    }
+
+    function CustomTripDetailComponent_section_27_div_13_div_142_div_2_ng_container_3_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainerStart"](0);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "img", 63);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "img", 67);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainerEnd"]();
       }
 
       if (rf & 2) {
-        var attachment_r460 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var attachment_r463 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
-        var ctx_r461 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
+        var ctx_r464 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r461.baseUrl + attachment_r460.AttachmentPath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r464.baseUrl + attachment_r463.AttachmentPath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_142_div_2_ng_template_4_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_142_div_2_ng_template_4_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "i", 64);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "i", 68);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_142_div_2_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_142_div_2_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 58);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 62);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 59);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 63);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "a", 60);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "a", 64);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, CustomTripDetailComponent_section_26_div_9_div_142_div_2_ng_container_3_Template, 2, 1, "ng-container", 54);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, CustomTripDetailComponent_section_27_div_13_div_142_div_2_ng_container_3_Template, 2, 1, "ng-container", 58);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_26_div_9_div_142_div_2_ng_template_4_Template, 1, 0, "ng-template", null, 61, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_27_div_13_div_142_div_2_ng_template_4_Template, 1, 0, "ng-template", null, 65, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "p", 62);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "p", 66);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](7);
 
@@ -4723,33 +4743,33 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var attachment_r460 = ctx.$implicit;
+        var attachment_r463 = ctx.$implicit;
 
-        var _r462 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](5);
+        var _r465 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](5);
 
-        var ctx_r459 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
+        var ctx_r462 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("href", ctx_r459.baseUrl + attachment_r460.AttachmentPath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("href", ctx_r462.baseUrl + attachment_r463.AttachmentPath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r459.isImage(attachment_r460.AttachmentPath))("ngIfElse", _r462);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r462.isImage(attachment_r463.AttachmentPath))("ngIfElse", _r465);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r459.getFileName(attachment_r460.AttachmentPath), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r462.getFileName(attachment_r463.AttachmentPath), " ");
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_142_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_142_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, CustomTripDetailComponent_section_26_div_9_div_142_div_2_Template, 8, 4, "div", 57);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, CustomTripDetailComponent_section_27_div_13_div_142_div_2_Template, 8, 4, "div", 61);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -4757,15 +4777,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r453 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
+        var ctx_r456 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r453.tripDetails.TripRequest.CustomTripReqAttachments);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r456.tripDetails.TripRequest.CustomTripReqAttachments);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_ng_template_143_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_ng_template_143_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "p");
 
@@ -4775,11 +4795,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_div_4_li_7_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_div_4_li_7_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li", 81);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li", 85);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "i", 82);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "i", 86);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "span");
 
@@ -4791,21 +4811,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var task_r477 = ctx.$implicit;
+        var task_r480 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](task_r477.TaskDetaisl);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](task_r480.TaskDetaisl);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_div_4_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_div_4_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 77);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 81);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 59);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 63);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 78);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 82);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "strong");
 
@@ -4815,11 +4835,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "div", 50);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "div", 54);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "ul", 79);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "ul", 83);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](7, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_div_4_li_7_Template, 4, 1, "li", 80);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](7, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_div_4_li_7_Template, 4, 1, "li", 84);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -4831,21 +4851,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var day_r475 = ctx.$implicit;
+        var day_r478 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](day_r475.DayName);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](day_r478.DayName);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", day_r475.DayPlan);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", day_r478.DayPlan);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 75);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 79);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h6");
 
@@ -4855,7 +4875,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div", 3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_div_4_Template, 8, 2, "div", 76);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_div_4_Template, 8, 2, "div", 80);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -4863,17 +4883,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2).$implicit;
+        var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2).$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r468.Itinerary);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r471.Itinerary);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_2_li_4_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_2_li_4_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li", 85);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li", 89);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "i");
 
@@ -4887,21 +4907,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var facility_r480 = ctx.$implicit;
+        var facility_r483 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassMapInterpolate1"]("fa ", facility_r480.font_awesome, " mr-3");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassMapInterpolate1"]("fa ", facility_r483.font_awesome, " mr-3");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](facility_r480.title);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](facility_r483.title);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_2_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_2_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 75);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 79);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h6");
 
@@ -4909,9 +4929,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "ul", 83);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "ul", 87);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_2_li_4_Template, 4, 4, "li", 84);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_2_li_4_Template, 4, 4, "li", 88);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -4919,77 +4939,77 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2).$implicit;
+        var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2).$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r468.SelectedFacilities);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r471.SelectedFacilities);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 74);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 78);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_1_Template, 5, 1, "div", 73);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_1_Template, 5, 1, "div", 77);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_div_2_Template, 5, 1, "div", 73);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](2, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_div_2_Template, 5, 1, "div", 77);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
 
       if (rf & 2) {
-        var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r468.Itinerary);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r471.Itinerary);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r468.SelectedFacilities && offer_r468.SelectedFacilities.length > 0);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r471.SelectedFacilities && offer_r471.SelectedFacilities.length > 0);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_ng_container_3_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_ng_container_3_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainerStart"](0);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "img", 88);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](1, "img", 92);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementContainerEnd"]();
       }
 
       if (rf & 2) {
-        var offerAttachment_r484 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var offerAttachment_r487 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
-        var ctx_r485 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](7);
+        var ctx_r488 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](7);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r485.baseUrl + offerAttachment_r484.FilePath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r488.baseUrl + offerAttachment_r487.FilePath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_ng_template_4_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_ng_template_4_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "i", 64);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](0, "i", 68);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 58);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 62);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 59);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 63);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "a", 60);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "a", 64);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_ng_container_3_Template, 2, 1, "ng-container", 54);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](3, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_ng_container_3_Template, 2, 1, "ng-container", 58);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_ng_template_4_Template, 1, 0, "ng-template", null, 87, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_ng_template_4_Template, 1, 0, "ng-template", null, 91, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "p", 62);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "p", 66);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](7);
 
@@ -5003,29 +5023,29 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var offerAttachment_r484 = ctx.$implicit;
+        var offerAttachment_r487 = ctx.$implicit;
 
-        var _r486 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](5);
+        var _r489 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](5);
 
-        var ctx_r483 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](7);
+        var ctx_r486 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](7);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("href", ctx_r483.baseUrl + offerAttachment_r484.FilePath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("href", ctx_r486.baseUrl + offerAttachment_r487.FilePath, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r483.isImage(offerAttachment_r484.FilePath))("ngIfElse", _r486);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r486.isImage(offerAttachment_r487.FilePath))("ngIfElse", _r489);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r483.getFileName(offerAttachment_r484.FilePath), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r486.getFileName(offerAttachment_r487.FilePath), " ");
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 86);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 90);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h6");
 
@@ -5035,7 +5055,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div", 3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_div_4_Template, 8, 4, "div", 57);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](4, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_div_4_Template, 8, 4, "div", 61);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5043,46 +5063,46 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r468.OfferAttachments);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", offer_r471.OfferAttachments);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_33_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_33_Template(rf, ctx) {
       if (rf & 1) {
-        var _r492 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r495 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 75);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 79);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "button", 89);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "button", 93);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_33_Template_button_click_1_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r492);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_33_Template_button_click_1_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r495);
 
-          var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+          var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
-          var ctx_r490 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](5);
+          var ctx_r493 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](5);
 
-          return ctx_r490.openAcceptOfferModal(offer_r468);
+          return ctx_r493.openAcceptOfferModal(offer_r471);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, " Accept Offer ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "button", 90);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "button", 94);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_33_Template_button_click_3_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r492);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_33_Template_button_click_3_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r495);
 
-          var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+          var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
-          var ctx_r493 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](5);
+          var ctx_r496 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](5);
 
-          return ctx_r493.openReviseOfferModal(offer_r468);
+          return ctx_r496.openReviseOfferModal(offer_r471);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](4, " Revise Offer ");
@@ -5093,19 +5113,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var offer_r468 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var offer_r471 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", offer_r468.TravellerStatus === "Revised");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", offer_r471.TravellerStatus === "Revised");
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 68);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 72);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h5", 69);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h5", 73);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
 
@@ -5187,84 +5207,84 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "button", 70);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "button", 74);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_Template_button_click_29_listener() {
-          var offer_r468 = ctx.$implicit;
-          return offer_r468.isExpanded = !offer_r468.isExpanded;
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_Template_button_click_29_listener() {
+          var offer_r471 = ctx.$implicit;
+          return offer_r471.isExpanded = !offer_r471.isExpanded;
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](30);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](31, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_31_Template, 3, 2, "div", 71);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](31, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_31_Template, 3, 2, "div", 75);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](32, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_32_Template, 5, 1, "div", 72);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](32, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_32_Template, 5, 1, "div", 76);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](33, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_div_33_Template, 5, 1, "div", 73);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](33, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_div_33_Template, 5, 1, "div", 77);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
 
       if (rf & 2) {
-        var offer_r468 = ctx.$implicit;
+        var offer_r471 = ctx.$implicit;
 
-        var operatorGroup_r466 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var operatorGroup_r469 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
-        var ctx_r467 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
+        var ctx_r470 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](4);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", operatorGroup_r466.operatorName, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", operatorGroup_r469.operatorName, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r468.OfferId, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r471.OfferId, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](11, 11, offer_r468.OfferPrice), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](11, 11, offer_r471.OfferPrice), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r468.Note, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r471.Note, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r468.TravellerStatus, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r471.TravellerStatus, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r468.OperatorStatus, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r471.OperatorStatus, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](28, 13, offer_r468.CreatedAt, "medium"), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](28, 13, offer_r471.CreatedAt, "dd-MMM-yyyy hh:mm a"), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r468.isExpanded ? "Hide Itinerary & Facilities" : "View Itinerary & Facilities", " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", offer_r471.isExpanded ? "Hide Itinerary & Facilities" : "View Itinerary & Facilities", " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r468.isExpanded);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r471.isExpanded);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r468.OfferAttachments && offer_r468.OfferAttachments.length > 0);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", offer_r471.OfferAttachments && offer_r471.OfferAttachments.length > 0);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r467.hasAcceptedOffer);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r470.hasAcceptedOffer);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_div_1_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_div_1_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 66);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 70);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_26_div_9_div_148_div_1_div_1_Template, 34, 16, "div", 67);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_27_div_13_div_148_div_1_div_1_Template, 34, 16, "div", 71);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](2, "slice");
 
@@ -5272,33 +5292,33 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var operatorGroup_r466 = ctx.$implicit;
+        var operatorGroup_r469 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind3"](2, 1, operatorGroup_r466.offers, 0, 1));
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](2, 1, operatorGroup_r469.offers, 0 - 1));
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_div_148_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_div_148_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_26_div_9_div_148_div_1_Template, 3, 5, "div", 65);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, CustomTripDetailComponent_section_27_div_13_div_148_div_1_Template, 3, 4, "div", 69);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
 
       if (rf & 2) {
-        var ctx_r456 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
+        var ctx_r459 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](3);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r456.categorizedOffers);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r459.categorizedOffers);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_ng_template_149_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_ng_template_149_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "p");
 
@@ -5308,13 +5328,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_9_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_13_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 49);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 53);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 50);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 54);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 51);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 55);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "h6");
 
@@ -5324,9 +5344,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "div", 3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 45);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "strong");
 
@@ -5340,13 +5360,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](11, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](11, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](14, "From:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](14, "Request ID:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5356,13 +5376,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](16, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](16, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](18, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](19, "To:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](19, "From:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5372,65 +5392,65 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](21, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](21, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](22, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](22, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](23, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](24, "Start Date:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](24, "To:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](25);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](26, "date");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](26, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](27, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](29, "Start Date:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](30);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](31, "date");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](27, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](32, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](33, "p", 57);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "strong");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](34, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](30, "End Date:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](31);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](32, "date");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](35, "End Date:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](36);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](33, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](34, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](35, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](36, "Duration:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](37);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](37, "date");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](38, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](38, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](39, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](39, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](40, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](41, "Number of Guests:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](41, "Duration:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5440,13 +5460,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](43, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](43, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](44, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](44, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](45, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](46, "Preferred Language:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](46, "Number of Guests:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5456,13 +5476,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](48, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](48, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](49, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](49, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](50, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](51, "Trip Type:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](51, "Preferred Language:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5472,13 +5492,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](53, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](53, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](54, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](54, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](55, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](56, "Accommodation Type:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](56, "Trip Type:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5488,13 +5508,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](58, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](58, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](59, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](59, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](60, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](61, "Transport Type:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](61, "Accommodation Type:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5504,13 +5524,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](63, "div", 45);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](63, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](64, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](64, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](65, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](66, "Activities:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](66, "Transport Type:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5522,11 +5542,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](68, "div", 45);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](69, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](69, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](70, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](71, "Note:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](71, "Activities:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5536,67 +5556,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](73, "div", 45);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](74, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](75, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](76, "Note:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](73, "div", 51);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](74, "h6");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](75, "Budget & Other Information");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](76, "div", 3);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](77, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](78, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](79, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](80, "Min Budget:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](81);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](82, "number");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](83, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](84, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](85, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](86, "Max Budget:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](87);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](88, "number");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](89, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](90, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](91, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](92, "Public:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](93);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](77);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5606,39 +5576,89 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](94, "div", 51);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](78, "div", 55);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](95, "h6");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](79, "h6");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](96, "Contact Information");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](97, "div", 3);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](98, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](99, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](100, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](101, "Name:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](80, "Budget & Other Information");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](102);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](81, "div", 3);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](82, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](83, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](84, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](85, "Min Budget:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](86);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](87, "number");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](103, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](88, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](104, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](89, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](90, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](91, "Max Budget:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](92);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](93, "number");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](94, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](95, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](96, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](97, "Public:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](98);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](99, "div", 55);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](100, "h6");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](101, "Contact Information");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](102, "div", 3);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](103, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](104, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](105, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](106, "Email:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](106, "Name:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5648,13 +5668,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](108, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](108, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](109, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](109, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](110, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](111, "Phone:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](111, "Email:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5664,13 +5684,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](113, "div", 53);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](113, "div", 56);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](114, "p", 52);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](114, "p", 57);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](115, "strong");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](116, "Emergency Phone:");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](116, "Phone:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5680,67 +5700,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](118, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](119, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](120, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](121, "Emergency Phone:");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](118, "div", 51);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](119, "h6");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](120, "Request Information");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](121, "div", 3);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](122, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](123, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](124, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](125, "Created At:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](126);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](127, "date");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](128, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](129, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](130, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](131, "Updated At:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](132);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](133, "date");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](134, "div", 53);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](135, "p", 52);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](136, "strong");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](137, "Request ID:");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](138);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](122);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5750,7 +5720,57 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](139, "div", 51);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](123, "div", 55);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](124, "h6");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](125, "Request Information");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](126, "div", 3);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](127, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](128, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](129, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](130, "Created At:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](131);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](132, "date");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](133, "div", 56);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](134, "p", 57);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](135, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](136, "Updated At:");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](137);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](138, "date");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](139, "div", 55);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](140, "h6");
 
@@ -5758,13 +5778,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](142, CustomTripDetailComponent_section_26_div_9_div_142_Template, 3, 1, "div", 54);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](142, CustomTripDetailComponent_section_27_div_13_div_142_Template, 3, 1, "div", 58);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](143, CustomTripDetailComponent_section_26_div_9_ng_template_143_Template, 2, 0, "ng-template", null, 55, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](143, CustomTripDetailComponent_section_27_div_13_ng_template_143_Template, 2, 0, "ng-template", null, 59, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](145, "div", 51);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](145, "div", 55);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](146, "h6");
 
@@ -5772,9 +5792,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](148, CustomTripDetailComponent_section_26_div_9_div_148_Template, 2, 1, "div", 54);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](148, CustomTripDetailComponent_section_27_div_13_div_148_Template, 2, 1, "div", 58);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](149, CustomTripDetailComponent_section_26_div_9_ng_template_149_Template, 2, 0, "ng-template", null, 56, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](149, CustomTripDetailComponent_section_27_div_13_ng_template_149_Template, 2, 0, "ng-template", null, 60, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplateRefExtractor"]);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5784,115 +5804,115 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var _r454 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](144);
+        var _r457 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](144);
 
-        var _r457 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](150);
+        var _r460 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵreference"](150);
 
-        var ctx_r451 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r452 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](10);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Title, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Title, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r451.fromCountryName || ctx_r451.tripDetails.TripRequest.FromCountry, " - ", ctx_r451.fromPlaceName || ctx_r451.tripDetails.TripRequest.FromPlace, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.ReferenceId, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r451.toCountryName || ctx_r451.tripDetails.TripRequest.ToCountry, " - ", ctx_r451.toPlaceName || ctx_r451.tripDetails.TripRequest.ToPlace, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r452.fromCountryName || ctx_r452.tripDetails.TripRequest.FromCountry, " - ", ctx_r452.fromPlaceName || ctx_r452.tripDetails.TripRequest.FromPlace, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](26, 29, ctx_r451.tripDetails.TripRequest.StartDate), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r452.toCountryName || ctx_r452.tripDetails.TripRequest.ToCountry, " - ", ctx_r452.toPlaceName || ctx_r452.tripDetails.TripRequest.ToPlace, " ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](31, 29, ctx_r452.tripDetails.TripRequest.StartDate), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](32, 31, ctx_r451.tripDetails.TripRequest.EndDate), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](37, 31, ctx_r452.tripDetails.TripRequest.EndDate), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Duration, " days ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Duration, " days ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.NumberOfGuest, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.NumberOfGuest, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.PreferLanguage, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.PreferLanguage, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.TripType, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.TripType, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.AccomodationType, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.AccomodationType, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.TransportType, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.TransportType, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Activities, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Activities, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Note, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Note, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](9);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](82, 33, ctx_r451.tripDetails.TripRequest.MinBudget), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](87, 33, ctx_r452.tripDetails.TripRequest.MinBudget), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](88, 35, ctx_r451.tripDetails.TripRequest.MaxBudget), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](93, 35, ctx_r452.tripDetails.TripRequest.MaxBudget), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.IsBroadCast, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.IsBroadCast, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](9);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Name, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Name, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Email, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Email, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.Phone, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.Phone, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.EmergencyPhone, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r452.tripDetails.TripRequest.EmergencyPhone, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](9);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](127, 37, ctx_r451.tripDetails.TripRequest.CreatedAt, "medium"), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](132, 37, ctx_r452.tripDetails.TripRequest.CreatedAt, "dd-MMM-yyyy hh:mm a"), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](133, 40, ctx_r451.tripDetails.TripRequest.UpdatedAt, "medium"), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](138, 40, ctx_r452.tripDetails.TripRequest.UpdatedAt, "dd-MMM-yyyy hh:mm a"), " ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r452.tripDetails.TripRequest.CustomTripReqAttachments && ctx_r452.tripDetails.TripRequest.CustomTripReqAttachments.length > 0)("ngIfElse", _r457);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r451.tripDetails.TripRequest.ReferenceId, " ");
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r451.tripDetails.TripRequest.CustomTripReqAttachments && ctx_r451.tripDetails.TripRequest.CustomTripReqAttachments.length > 0)("ngIfElse", _r454);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r451.categorizedOffers && ctx_r451.categorizedOffers.length > 0)("ngIfElse", _r457);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r452.categorizedOffers && ctx_r452.categorizedOffers.length > 0)("ngIfElse", _r460);
       }
     }
 
-    function CustomTripDetailComponent_section_26_div_10_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_div_14_Template(rf, ctx) {
       if (rf & 1) {
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
 
@@ -5906,8 +5926,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
     }
 
-    function CustomTripDetailComponent_section_26_Template(rf, ctx) {
+    function CustomTripDetailComponent_section_27_Template(rf, ctx) {
       if (rf & 1) {
+        var _r502 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "section", 44);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 1);
@@ -5916,23 +5938,43 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div", 45);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "h4", 46);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "div", 46);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](5, " Custom Trip Request Details ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "h4", 47);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "span");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](6, " Custom Trip Request Details ");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](7, "lowercase");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "span");
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](8, "lowercase");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](9);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](9, CustomTripDetailComponent_section_26_div_9_Template, 151, 43, "div", 47);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](10, "button", 48);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](10, CustomTripDetailComponent_section_26_div_10_Template, 3, 0, "div", 48);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_section_27_Template_button_click_10_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r502);
+
+          var ctx_r501 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+
+          return ctx_r501.reassignToOtherOperator();
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](11, " ReAssign To Other Operator ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](12, CustomTripDetailComponent_section_27_button_12_Template, 2, 0, "button", 49);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](13, CustomTripDetailComponent_section_27_div_13_Template, 151, 43, "div", 50);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](14, CustomTripDetailComponent_section_27_div_14_Template, 3, 0, "div", 51);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -5946,13 +5988,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       if (rf & 2) {
         var ctx_r448 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](7);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassMapInterpolate1"]("status-badge status-", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](7, 6, ctx_r448.tripDetails == null ? null : ctx_r448.tripDetails.TripRequest == null ? null : ctx_r448.tripDetails.TripRequest.ReqStatus), "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassMapInterpolate1"]("status-badge status-", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](8, 7, ctx_r448.tripDetails == null ? null : ctx_r448.tripDetails.TripRequest == null ? null : ctx_r448.tripDetails.TripRequest.ReqStatus), "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r448.tripDetails == null ? null : ctx_r448.tripDetails.TripRequest == null ? null : ctx_r448.tripDetails.TripRequest.ReqStatus);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r448.shouldShowCancelButton());
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
@@ -5964,9 +6010,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
     }
 
-    function CustomTripDetailComponent_option_44_Template(rf, ctx) {
+    function CustomTripDetailComponent_option_45_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "option", 91);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "option", 95);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
 
@@ -5974,19 +6020,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var country_r498 = ctx.$implicit;
+        var country_r503 = ctx.$implicit;
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("value", country_r498.Id);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("value", country_r503.Id);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", country_r498.Name, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", country_r503.Name, " ");
       }
     }
 
-    function CustomTripDetailComponent_option_51_Template(rf, ctx) {
+    function CustomTripDetailComponent_option_52_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "option", 91);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "option", 95);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
 
@@ -5994,13 +6040,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var city_r499 = ctx.$implicit;
+        var city_r504 = ctx.$implicit;
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("value", city_r499.Id);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("value", city_r504.Id);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", city_r499.PartialVisitPlace, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", city_r504.PartialVisitPlace, " ");
       }
     }
 
@@ -6390,6 +6436,94 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             _this11.toastr.error('Failed to send revision request.', 'Error');
           });
         }
+      }, {
+        key: "shouldShowCancelButton",
+        value: function shouldShowCancelButton() {
+          if (!this.tripDetails || !this.tripDetails.TripRequest) {
+            return false;
+          }
+
+          var reqStatus = this.tripDetails.TripRequest.ReqStatus;
+          return reqStatus === 'Pending';
+        }
+      }, {
+        key: "cancelTripRequest",
+        value: function cancelTripRequest() {
+          var _this12 = this;
+
+          if (!this.tripId) {
+            this.toastr.error('Invalid trip request ID.', 'Error');
+            return;
+          }
+
+          var referenceId = parseInt(this.tripId, 10);
+
+          if (isNaN(referenceId)) {
+            this.toastr.error('Invalid reference ID.', 'Error');
+            return;
+          } // Confirm before canceling
+
+
+          if (!confirm('Are you sure you want to cancel this trip request?')) {
+            return;
+          }
+
+          this.customTripService.cancelTripRequest(referenceId).subscribe(function (res) {
+            if (res.Status) {
+              _this12.toastr.success('Trip request canceled successfully!', 'Success'); // Refresh the trip details to update the status
+
+
+              _this12.initData();
+            } else {
+              _this12.toastr.error(res.Message || 'Failed to cancel trip request.', 'Error');
+            }
+          }, function (error) {
+            _this12.toastr.error('Failed to cancel trip request.', 'Error');
+
+            console.error('Error canceling trip request:', error);
+          });
+        }
+      }, {
+        key: "reassignToOtherOperator",
+        value: function reassignToOtherOperator() {
+          if (!this.tripDetails || !this.tripDetails.TripRequest) {
+            return;
+          }
+
+          var tripRequest = this.tripDetails.TripRequest; // Prepare data to prefill the form
+
+          var prefillData = {
+            Title: tripRequest.Title || '',
+            Name: tripRequest.Name || '',
+            Email: tripRequest.Email || '',
+            Phone: tripRequest.Phone || '',
+            EmergencyPhone: tripRequest.EmergencyPhone || '',
+            FromCountry: tripRequest.FromCountry || '',
+            FromPlace: tripRequest.FromPlace || '',
+            ToCountry: tripRequest.ToCountry || '',
+            ToPlace: tripRequest.ToPlace || '',
+            OperatorId: null,
+            NumberOfGuest: tripRequest.NumberOfGuest || 1,
+            StartDate: tripRequest.StartDate || '',
+            EndDate: tripRequest.EndDate || '',
+            MinBudget: tripRequest.MinBudget || 0,
+            MaxBudget: tripRequest.MaxBudget || 0,
+            PreferLanguage: tripRequest.PreferLanguage || '',
+            TripType: tripRequest.TripType || '',
+            AccomodationType: tripRequest.AccomodationType || '',
+            TransportType: tripRequest.TransportType || '',
+            Activities: tripRequest.Activities || '',
+            Note: tripRequest.Note || '',
+            IsBroadCast: false // Set to false for reassignment
+
+          }; // Navigate to request-custom-trip with state data
+
+          this.router.navigate(['/request-custom-trip'], {
+            state: {
+              prefillData: prefillData
+            }
+          });
+        }
       }]);
     }();
 
@@ -6400,9 +6534,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     CustomTripDetailComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
       type: CustomTripDetailComponent,
       selectors: [["app-custom-trip-detail"]],
-      decls: 87,
+      decls: 88,
       vars: 25,
-      consts: [[1, "overview-banner", "jero-inner-detail-banner"], [1, "container"], [1, "banner-inner-text"], [1, "row"], [1, "col-md-8"], [1, "banner-inner-content"], [1, "banner-inner-title"], [1, "wrap-to-frm-detail"], [1, "fa", "fa-map-marker"], [1, "col-md-4"], [1, "price-banner-part"], [1, "inner-banner", "d-none-mobile"], [1, "card-img-overlay", "banner-img-overlay-custom"], [1, "overlay-banner-title"], [1, "rs-banner"], [1, "per-person"], ["class", "jero-checkout py-5", 4, "ngIf"], ["tabindex", "-1", "role", "dialog", 1, "modal", 3, "ngStyle"], ["role", "document", 1, "modal-dialog"], [1, "modal-content"], [1, "modal-header"], [1, "modal-title"], ["type", "button", "aria-label", "Close", 1, "close", 3, "click"], ["aria-hidden", "true"], [1, "modal-body"], [3, "formGroup", "ngSubmit"], [1, "form-group"], ["for", "country"], ["id", "country", "formControlName", "Country", 1, "form-control", 3, "change"], ["value", "", "disabled", "", "selected", ""], [3, "value", 4, "ngFor", "ngForOf"], ["for", "city"], ["id", "city", "formControlName", "City", 1, "form-control"], ["for", "street"], ["type", "text", "id", "street", "formControlName", "Street", 1, "form-control"], ["for", "postcode"], ["type", "text", "id", "postcode", "formControlName", "Postcode", 1, "form-control"], ["for", "otherAddress"], ["id", "otherAddress", "formControlName", "OtherAddress", "rows", "3", 1, "form-control"], [1, "modal-footer"], ["type", "button", 1, "btn", "btn-secondary", 3, "click"], ["type", "button", 1, "btn", "btn-primary", 3, "disabled", "click"], ["rows", "4", "placeholder", "Enter your notes here...", 1, "form-control", 3, "ngModel", "ngModelChange"], ["type", "button", 1, "btn", "btn-primary", 3, "click"], [1, "jero-checkout", "py-5"], [1, "col-md-12"], [1, "detail-header", 2, "margin-top", "20px", "margin-left", "20px"], ["class", "card custom-detail-card", 4, "ngIf"], [4, "ngIf"], [1, "card", "custom-detail-card"], [1, "card-body"], [1, "detail-section"], [1, "detail-text"], [1, "col-md-6"], [4, "ngIf", "ngIfElse"], ["noAttachments", ""], ["noOffers", ""], ["class", "col-md-4 mb-3", 4, "ngFor", "ngForOf"], [1, "col-md-4", "mb-3"], [1, "card", "h-100"], ["target", "_blank", 1, "d-flex", "flex-column", "align-items-center", "justify-content-center", "p-2", 3, "href"], ["fileAttachment", ""], [1, "text-center", "mt-2", "mb-0", "text-truncate", "w-100"], ["alt", "Attachment", 1, "img-fluid", "attachment-thumbnail", 3, "src"], [1, "fa", "fa-file-text-o", "fa-3x", "text-secondary"], ["class", "operator-offers-group mb-4", 4, "ngFor", "ngForOf"], [1, "operator-offers-group", "mb-4"], ["class", "offer-details mt-2 p-3 border rounded", 4, "ngFor", "ngForOf"], [1, "offer-details", "mt-2", "p-3", "border", "rounded"], [1, "offer-operator-name"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-primary-outlined", "mb-2", 3, "click"], ["class", "offer-expanded-details", 4, "ngIf"], ["class", "attachments-in-offer mt-3", 4, "ngIf"], ["class", "mt-3", 4, "ngIf"], [1, "offer-expanded-details"], [1, "mt-3"], ["class", "col-md-6 col-lg-4 mb-3", 4, "ngFor", "ngForOf"], [1, "col-md-6", "col-lg-4", "mb-3"], [1, "card-header"], [1, "list-unstyled"], ["class", "d-flex align-items-start", 4, "ngFor", "ngForOf"], [1, "d-flex", "align-items-start"], [1, "fa", "fa-check-circle", "text-success", "mr-2", "mt-1"], [1, "list-group", "list-group-flush"], ["class", "list-group-item d-flex align-items-center", 4, "ngFor", "ngForOf"], [1, "list-group-item", "d-flex", "align-items-center"], [1, "attachments-in-offer", "mt-3"], ["offerFileIcon", ""], ["alt", "Offer Attachment", 1, "img-fluid", "attachment-thumbnail", 3, "src"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-primary", "mr-2", 3, "click"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-secondary", 3, "disabled", "click"], [3, "value"]],
+      consts: [[1, "overview-banner", "jero-inner-detail-banner"], [1, "container"], [1, "banner-inner-text"], [1, "row"], [1, "col-md-8"], [1, "banner-inner-content"], [1, "banner-inner-title"], [1, "wrap-to-frm-detail"], [1, "fa", "fa-map-marker"], [1, "col-md-4"], [1, "price-banner-part"], [1, "inner-banner", "d-none-mobile"], [1, "card-img-overlay", "banner-img-overlay-custom"], [1, "overlay-banner-title"], [1, "d-flex", "justify-content-center", "align-items-center"], ["height", "30px", "src", "../../../assets/img/revamp/riyal.svg", "width", "25px", 1, "currency", 2, "filter", "invert(1) brightness(2)"], ["class", "jero-checkout py-5", 4, "ngIf"], ["tabindex", "-1", "role", "dialog", 1, "modal", 3, "ngStyle"], ["role", "document", 1, "modal-dialog"], [1, "modal-content"], [1, "modal-header"], [1, "modal-title"], ["type", "button", "aria-label", "Close", 1, "close", 3, "click"], ["aria-hidden", "true"], [1, "modal-body"], [3, "formGroup", "ngSubmit"], [1, "form-group"], ["for", "country"], ["id", "country", "formControlName", "Country", 1, "form-control", 3, "change"], ["value", "", "disabled", "", "selected", ""], [3, "value", 4, "ngFor", "ngForOf"], ["for", "city"], ["id", "city", "formControlName", "City", 1, "form-control"], ["for", "street"], ["type", "text", "id", "street", "formControlName", "Street", 1, "form-control"], ["for", "postcode"], ["type", "text", "id", "postcode", "formControlName", "Postcode", 1, "form-control"], ["for", "otherAddress"], ["id", "otherAddress", "formControlName", "OtherAddress", "rows", "3", 1, "form-control"], [1, "modal-footer"], ["type", "button", 1, "btn", "btn-secondary", 3, "click"], ["type", "button", 1, "btn", "btn-primary", 3, "disabled", "click"], ["rows", "4", "placeholder", "Enter your notes here...", 1, "form-control", 3, "ngModel", "ngModelChange"], ["type", "button", 1, "btn", "btn-primary", 3, "click"], [1, "jero-checkout", "py-5"], [1, "col-md-12"], [1, "d-flex", "justify-content-between", "align-items-center", 2, "margin-top", "20px", "margin-left", "20px", "margin-right", "20px"], [1, "detail-header", "mb-0"], [1, "btn", "jero-btn", "jero-btn-primary", 2, "margin-left", "10px", 3, "click"], ["class", "btn jero-btn jero-btn-danger", "style", "margin-left: 10px;", 3, "click", 4, "ngIf"], ["class", "card custom-detail-card", 4, "ngIf"], [4, "ngIf"], [1, "btn", "jero-btn", "jero-btn-danger", 2, "margin-left", "10px", 3, "click"], [1, "card", "custom-detail-card"], [1, "card-body"], [1, "detail-section"], [1, "col-md-6"], [1, "detail-text"], [4, "ngIf", "ngIfElse"], ["noAttachments", ""], ["noOffers", ""], ["class", "col-md-4 mb-3", 4, "ngFor", "ngForOf"], [1, "col-md-4", "mb-3"], [1, "card", "h-100"], ["target", "_blank", 1, "d-flex", "flex-column", "align-items-center", "justify-content-center", "p-2", 3, "href"], ["fileAttachment", ""], [1, "text-center", "mt-2", "mb-0", "text-truncate", "w-100"], ["alt", "Attachment", 1, "img-fluid", "attachment-thumbnail", 3, "src"], [1, "fa", "fa-file-text-o", "fa-3x", "text-secondary"], ["class", "operator-offers-group mb-4", 4, "ngFor", "ngForOf"], [1, "operator-offers-group", "mb-4"], ["class", "offer-details mt-2 p-3 border rounded", 4, "ngFor", "ngForOf"], [1, "offer-details", "mt-2", "p-3", "border", "rounded"], [1, "offer-operator-name"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-primary-outlined", "mb-2", 3, "click"], ["class", "offer-expanded-details", 4, "ngIf"], ["class", "attachments-in-offer mt-3", 4, "ngIf"], ["class", "mt-3", 4, "ngIf"], [1, "offer-expanded-details"], [1, "mt-3"], ["class", "col-md-6 col-lg-4 mb-3", 4, "ngFor", "ngForOf"], [1, "col-md-6", "col-lg-4", "mb-3"], [1, "card-header"], [1, "list-unstyled"], ["class", "d-flex align-items-start", 4, "ngFor", "ngForOf"], [1, "d-flex", "align-items-start"], [1, "fa", "fa-check-circle", "text-success", "mr-2", "mt-1"], [1, "list-group", "list-group-flush"], ["class", "list-group-item d-flex align-items-center", 4, "ngFor", "ngForOf"], [1, "list-group-item", "d-flex", "align-items-center"], [1, "attachments-in-offer", "mt-3"], ["offerFileIcon", ""], ["alt", "Offer Attachment", 1, "img-fluid", "attachment-thumbnail", 3, "src"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-primary", "mr-2", 3, "click"], [1, "btn", "btn-sm", "jero-btn", "jero-btn-secondary", 3, "disabled", "click"], [3, "value"]],
       template: function CustomTripDetailComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "section", 0);
@@ -6457,21 +6591,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](19, "div", 13);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](20, "span", 14);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](20, "div", 14);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](21);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](21, "img", 15);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](22, "number");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](22);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](23, "number");
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](24, "p", 15);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](24, "img", 15);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](25, "Budget");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](25);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipe"](26, "number");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -6491,153 +6623,155 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](26, CustomTripDetailComponent_section_26_Template, 11, 8, "section", 16);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](27, "div", 17);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](27, CustomTripDetailComponent_section_27_Template, 15, 9, "section", 16);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "div", 18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "div", 17);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "div", 19);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "div", 18);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](30, "div", 20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](30, "div", 19);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](31, "h5", 21);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](31, "div", 20);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](32, "Provide Your Address");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](32, "h5", 21);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](33, "Provide Your Address");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](33, "button", 22);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](34, "button", 22);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_33_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_34_listener() {
             return ctx.showAddressModal = false;
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](34, "span", 23);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](35, "span", 23);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](35, "\xD7");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](36, "\xD7");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](36, "div", 24);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](37, "form", 25);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](37, "div", 24);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngSubmit", function CustomTripDetailComponent_Template_form_ngSubmit_37_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](38, "form", 25);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngSubmit", function CustomTripDetailComponent_Template_form_ngSubmit_38_listener() {
             return ctx.onAddressSubmit();
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](38, "div", 26);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](39, "div", 26);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](39, "label", 27);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](40, "label", 27);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](40, "Country");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](41, "Country");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](41, "select", 28);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](42, "select", 28);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("change", function CustomTripDetailComponent_Template_select_change_41_listener($event) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("change", function CustomTripDetailComponent_Template_select_change_42_listener($event) {
             return ctx.onCountryChange($event);
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](42, "option", 29);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](43, "option", 29);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](43, "Select Country");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](44, CustomTripDetailComponent_option_44_Template, 2, 2, "option", 30);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](44, "Select Country");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](45, "div", 26);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](46, "label", 31);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](47, "City");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](48, "select", 32);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](49, "option", 29);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](50, "Select City");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](51, CustomTripDetailComponent_option_51_Template, 2, 2, "option", 30);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](45, CustomTripDetailComponent_option_45_Template, 2, 2, "option", 30);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](52, "div", 26);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](46, "div", 26);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](53, "label", 33);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](47, "label", 31);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](54, "Street");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](55, "input", 34);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](48, "City");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](56, "div", 26);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](49, "select", 32);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](57, "label", 35);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](50, "option", 29);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](58, "Postcode");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](59, "input", 36);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](51, "Select City");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](60, "div", 26);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](61, "label", 37);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](62, "Other Address Details");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](63, "textarea", 38);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](52, CustomTripDetailComponent_option_52_Template, 2, 2, "option", 30);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](53, "div", 26);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](54, "label", 33);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](55, "Street");
+
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](64, "div", 39);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](56, "input", 34);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](65, "button", 40);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_65_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](57, "div", 26);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](58, "label", 35);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](59, "Postcode");
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](60, "input", 36);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](61, "div", 26);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](62, "label", 37);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](63, "Other Address Details");
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](64, "textarea", 38);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](65, "div", 39);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](66, "button", 40);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_66_listener() {
             return ctx.showAddressModal = false;
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](66, " Close ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](67, " Close ");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](67, "button", 41);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](68, "button", 41);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_67_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_68_listener() {
             return ctx.onAddressSubmit();
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](68, " Confirm & Accept ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](69, " Confirm & Accept ");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -6649,47 +6783,47 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](69, "div", 17);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](70, "div", 17);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](70, "div", 18);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](71, "div", 18);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](71, "div", 19);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](72, "div", 19);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](72, "div", 20);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](73, "div", 20);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](73, "h5", 21);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](74, "h5", 21);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](74, "Revise Offer");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](75, "Revise Offer");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](75, "button", 22);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](76, "button", 22);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_75_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_76_listener() {
             return ctx.showReviseModal = false;
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](76, "span", 23);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](77, "span", 23);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](77, "\xD7");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](78, "\xD7");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](78, "div", 24);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](79, "p");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](79, "div", 24);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](80, "Please enter your revision request:");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](80, "p");
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](81, "Please enter your revision request:");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](81, "textarea", 42);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](82, "textarea", 42);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngModelChange", function CustomTripDetailComponent_Template_textarea_ngModelChange_81_listener($event) {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngModelChange", function CustomTripDetailComponent_Template_textarea_ngModelChange_82_listener($event) {
             return ctx.reviseNote = $event;
           });
 
@@ -6697,25 +6831,25 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](82, "div", 39);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](83, "div", 39);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](83, "button", 40);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](84, "button", 40);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_83_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_84_listener() {
             return ctx.showReviseModal = false;
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](84, " Close ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](85, " Close ");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](85, "button", 43);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](86, "button", 43);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_85_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function CustomTripDetailComponent_Template_button_click_86_listener() {
             return ctx.onReviseSubmit();
           });
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](86, " Submit Revision ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](87, " Submit Revision ");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -6743,11 +6877,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx.toPlaceName || (ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.ToPlace), ", ", ctx.toCountryName || (ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.ToCountry), " ");
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](7);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](8);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](22, 17, ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.MinBudget), " - $", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](23, 19, ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.MaxBudget), " ");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" \xA0", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](23, 17, ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.MinBudget), " - ");
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" \xA0", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](26, 19, ctx.tripDetails == null ? null : ctx.tripDetails.TripRequest == null ? null : ctx.tripDetails.TripRequest.MaxBudget), " ");
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.tripDetails);
 
@@ -7330,24 +7468,24 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getFavoriteTrips",
         value: function getFavoriteTrips() {
-          var _this12 = this;
+          var _this13 = this;
 
           this.tripService.getFavoriteTrips().subscribe(function (data) {
             console.log(data);
-            _this12.trips = data.Data;
+            _this13.trips = data.Data;
           }, function (error) {});
         }
       }, {
         key: "deleteFavoriteTrip",
         value: function deleteFavoriteTrip(tripId) {
-          var _this13 = this;
+          var _this14 = this;
 
           this.tripService.deleteFavoriteTrip(tripId).subscribe(function (data) {
             // console.log( data )
             if (data.Status === true) {
-              _this13.toastr.success(data.Message, 'Success!');
+              _this14.toastr.success(data.Message, 'Success!');
 
-              _this13.getFavoriteTrips();
+              _this14.getFavoriteTrips();
             }
           }, function (error) {});
         }
@@ -7747,13 +7885,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "loadCustomTrips",
         value: function loadCustomTrips() {
-          var _this14 = this;
+          var _this15 = this;
 
           this.customTripService.getMyCustomTrips().pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["switchMap"])(function (res) {
             if (res.Status && res.Data && res.Data.length > 0) {
               var trips = res.Data;
 
-              var countries$ = _this14.utilitiesService.GetCountry();
+              var countries$ = _this15.utilitiesService.GetCountry();
 
               var countryIds = _toConsumableArray(new Set(trips.map(function (t) {
                 return t.FromCountry;
@@ -7764,7 +7902,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               });
 
               var placeCalls = countryIds.map(function (id) {
-                return _this14.utilitiesService.GetVisitPlacesByCountry(id).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(function (placeRes) {
+                return _this15.utilitiesService.GetVisitPlacesByCountry(id).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_2__["map"])(function (placeRes) {
                   return placeRes.Data || [];
                 }));
               });
@@ -7791,13 +7929,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 });
               }));
             } else {
-              if (res.Status === false) _this14.toastr.error(res.Message, 'Error');
+              if (res.Status === false) _this15.toastr.error(res.Message, 'Error');
               return Object(rxjs__WEBPACK_IMPORTED_MODULE_1__["of"])([]); // Return empty array if no data or error
             }
           })).subscribe(function (processedTrips) {
-            _this14.customTrips = processedTrips;
+            _this15.customTrips = processedTrips;
           }, function (error) {
-            _this14.toastr.error('Failed to load custom trips.', 'Error');
+            _this15.toastr.error('Failed to load custom trips.', 'Error');
           });
         }
       }]);
@@ -8064,36 +8202,36 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getNotifications",
         value: function getNotifications() {
-          var _this15 = this;
+          var _this16 = this;
 
           this.AccountService.GetNotifications(this.currentPage).subscribe(function (arg) {
             if (arg.Status) {
-              _this15.notifications.push.apply(_this15.notifications, arg.Data);
+              _this16.notifications.push.apply(_this16.notifications, arg.Data);
 
-              _this15.currentPage = arg.PageNo;
+              _this16.currentPage = arg.PageNo;
             }
           });
         }
       }, {
         key: "removeNotifications",
         value: function removeNotifications(id) {
-          var _this16 = this;
+          var _this17 = this;
 
           this.AccountService.RemoveNotifications(id).subscribe(function (arg) {
-            _this16.notifications.splice(_this16.notifications.findIndex(function (x) {
+            _this17.notifications.splice(_this17.notifications.findIndex(function (x) {
               return x.Id == id;
             }), 1);
 
-            _this16.toastr.success("Notification Removed", "Success!");
+            _this17.toastr.success("Notification Removed", "Success!");
           });
         }
       }, {
         key: "removeAll",
         value: function removeAll() {
-          var _this17 = this;
+          var _this18 = this;
 
           this.AccountService.RemoveAllNotifications().subscribe(function (arg) {
-            _this17.notifications = [];
+            _this18.notifications = [];
           });
         }
       }, {
@@ -9237,25 +9375,25 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getCountries",
         value: function getCountries() {
-          var _this18 = this;
+          var _this19 = this;
 
           this.utilitiesService.GetCountry().subscribe(function (res) {
             if (res.Status) {
-              _this18.countries = res.Data;
-              _this18.countryCodes = res.Data.map(function (country) {
+              _this19.countries = res.Data;
+              _this19.countryCodes = res.Data.map(function (country) {
                 return {
                   name: country.Name,
                   dial_code: '+' + country.DailingCode
                 };
               });
 
-              if (_this18.user && _this18.user.Country) {
-                var selectedCountry = _this18.countries.find(function (c) {
-                  return c.Name === _this18.user.Country;
+              if (_this19.user && _this19.user.Country) {
+                var selectedCountry = _this19.countries.find(function (c) {
+                  return c.Name === _this19.user.Country;
                 });
 
                 if (selectedCountry) {
-                  _this18.getCities(selectedCountry.Id);
+                  _this19.getCities(selectedCountry.Id);
                 }
               }
             }
@@ -9266,11 +9404,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getCities",
         value: function getCities(countryId) {
-          var _this19 = this;
+          var _this20 = this;
 
           this.utilitiesService.GetCity(countryId).subscribe(function (res) {
             if (res.Status) {
-              _this19.cities = res.Data;
+              _this20.cities = res.Data;
             }
           }, function (error) {
             console.error('Error fetching cities:', error);
@@ -9337,13 +9475,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "UpdateProfile",
         value: function UpdateProfile() {
-          var _this20 = this;
+          var _this21 = this;
 
           if (this.updateProfileForm.valid) {
             this.showFormError = false;
             this.UserProfile = this.updateProfileForm.value;
             var selectedCountry = this.countries.find(function (c) {
-              return c.Name === _this20.UserProfile.Country;
+              return c.Name === _this21.UserProfile.Country;
             });
 
             if (selectedCountry) {
@@ -9351,7 +9489,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             }
 
             var selectedCity = this.cities.find(function (c) {
-              return c.Name === _this20.UserProfile.City;
+              return c.Name === _this21.UserProfile.City;
             });
 
             if (selectedCity) {
@@ -9363,16 +9501,16 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             this.AccountService.UpdateUserProfile(this.UserProfile).subscribe({
               next: function next(data) {
                 if (data.Status === true) {
-                  _this20.toastr.success(data.Message, "Success!");
+                  _this21.toastr.success(data.Message, "Success!");
 
-                  _this20.GetProfile(); // Refresh profile data
+                  _this21.GetProfile(); // Refresh profile data
 
 
-                  _this20.isEditing = false; // Switch back to display mode
+                  _this21.isEditing = false; // Switch back to display mode
                 }
               },
               error: function error(_error) {
-                _this20.toastr.error("Failed to update profile", "Error");
+                _this21.toastr.error("Failed to update profile", "Error");
 
                 console.error(_error);
               }
@@ -9410,7 +9548,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "UpdateProfileImage",
         value: function UpdateProfileImage() {
-          var _this21 = this;
+          var _this22 = this;
 
           if (this.croppedImage) {
             // Remove base64 prefix
@@ -9422,9 +9560,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 var _a;
 
                 if (data.Status === true) {
-                  _this21.toastr.success(data.Message, "Success!");
+                  _this22.toastr.success(data.Message, "Success!");
 
-                  _this21.GetProfile(); // Refresh profile data
+                  _this22.GetProfile(); // Refresh profile data
                   // Close modal programmatically
 
 
@@ -9450,7 +9588,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 }
               },
               error: function error(_error2) {
-                _this21.toastr.error("Failed to update profile image", "Error");
+                _this22.toastr.error("Failed to update profile image", "Error");
 
                 console.error(_error2);
               }
@@ -9463,21 +9601,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "GetProfile",
         value: function GetProfile() {
-          var _this22 = this;
+          var _this23 = this;
 
           this.AccountService.GetProfile().subscribe({
             next: function next(data) {
               var _a;
 
-              _this22.user = data.Data;
+              _this23.user = data.Data;
               localStorage.setItem("UserProfile", JSON.stringify(data.Data)); // Update profile image if available
 
-              if ((_a = _this22.user) === null || _a === void 0 ? void 0 : _a.ProfileImage) {
-                _this22.croppedImage = _this22.baseUrl + _this22.user.ProfileImage;
+              if ((_a = _this23.user) === null || _a === void 0 ? void 0 : _a.ProfileImage) {
+                _this23.croppedImage = _this23.baseUrl + _this23.user.ProfileImage;
               }
             },
             error: function error(_error3) {
-              _this22.toastr.error("Failed to fetch profile", "Error");
+              _this23.toastr.error("Failed to fetch profile", "Error");
 
               console.error(_error3);
             }
@@ -9948,7 +10086,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "ChangePassword",
         value: function ChangePassword() {
-          var _this23 = this;
+          var _this24 = this;
 
           if (this.changePasswordForm.valid) {
             this.showFormError = false;
@@ -9958,7 +10096,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             }).subscribe(function (data) {
               // console.log(data)
               if (data.Status === true) {
-                _this23.toastr.success(data.Message, 'Success!');
+                _this24.toastr.success(data.Message, 'Success!');
               }
             });
           } else {
@@ -9968,15 +10106,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "DeactivateAccount",
         value: function DeactivateAccount() {
-          var _this24 = this;
+          var _this25 = this;
 
           this.AccountService.DeactivaAccount().subscribe(function (data) {
             console.log(data);
 
             if (data.Status === true) {
-              _this24.toastr.success(data.Message, 'Success!');
+              _this25.toastr.success(data.Message, 'Success!');
 
-              _this24._authService.logout();
+              _this25._authService.logout();
             }
           }, function (error) {
             console.log(error);
@@ -10728,7 +10866,8 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       this.GET_MY_CUSTOM_TRIPS = 'CustomTrip/GetMyCustomTripRequests';
       this.GET_CUSTOM_TRIP_DETAILS = 'CustomTrip/GetCustomTripDetails';
       this.ACCEPT_OFFER = 'CustomTrip/AcceptOffer';
-      this.REVISE_OFFER = 'CustomTrip/ReviseOffer'; //Landing APIS
+      this.REVISE_OFFER = 'CustomTrip/ReviseOffer';
+      this.CANCEL_TRIP_REQUEST = 'CustomTrip/CancelTripRequest'; //Landing APIS
 
       this.VISIT_PlACES = 'Utilities/GetVistPlaces'; //GET
 
@@ -10951,7 +11090,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       return _createClass(AuthService, [{
         key: "login",
         value: function login(email, passwod, returnUrl) {
-          var _this25 = this;
+          var _this26 = this;
 
           this.apiService.GetToken(email, passwod).subscribe(function (data) {
             var result = data; // console.log(data);
@@ -10962,21 +11101,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               // this.request.set_isLogin = false;
               // $('#loginlooding').hide();
 
-              _this25.accService.GetProfile().subscribe(function (data) {
+              _this26.accService.GetProfile().subscribe(function (data) {
                 if (data.Data.RoleId === 4) {
                   localStorage.setItem('UserProfile', JSON.stringify(data.Data));
 
                   if (data.NeedToShowWelcomeBack === true) {
-                    _this25.toastr.success('We missed you.', 'Welcome Back!');
+                    _this26.toastr.success('We missed you.', 'Welcome Back!');
                   } else {
-                    _this25.toastr.success('Logged in.', 'Success!');
+                    _this26.toastr.success('Logged in.', 'Success!');
                   }
 
                   window.location.href = returnUrl; // this.router.navigateByUrl(this.returnUrl)
                 } else {
                   localStorage.removeItem('token');
 
-                  _this25.toastr.error('Invalid user.', 'Error!');
+                  _this26.toastr.error('Invalid user.', 'Error!');
                 }
               }); // });
 
@@ -10989,30 +11128,30 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               } // $('#loginlooding').hide();
 
 
-              _this25.toastr.error(err.error.error_description, 'Error!');
+              _this26.toastr.error(err.error.error_description, 'Error!');
             }
           });
         }
       }, {
         key: "getProfile",
         value: function getProfile(returnUrl) {
-          var _this26 = this;
+          var _this27 = this;
 
           this.accService.GetProfile().subscribe(function (data) {
             if (data.Data.RoleId === 4) {
               localStorage.setItem('UserProfile', JSON.stringify(data.Data));
 
               if (data.NeedToShowWelcomeBack === true) {
-                _this26.toastr.success('We missed you.', 'Welcome Back!');
+                _this27.toastr.success('We missed you.', 'Welcome Back!');
               } else {
-                _this26.toastr.success('Logged in.', 'Success!');
+                _this27.toastr.success('Logged in.', 'Success!');
               }
 
               window.location.href = returnUrl; // this.router.navigateByUrl(this.returnUrl)
             } else {
               localStorage.removeItem('token');
 
-              _this26.toastr.error('Invalid user.', 'Error!');
+              _this27.toastr.error('Invalid user.', 'Error!');
             }
           });
         } // to logout
@@ -11226,6 +11365,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             Comment: comment
           });
         }
+      }, {
+        key: "cancelTripRequest",
+        value: function cancelTripRequest(referenceId) {
+          return this.apiService.GenericServiceCallMethod('get', "".concat(this.apiEndPoints.CANCEL_TRIP_REQUEST, "?refrenceId=").concat(referenceId), '', '');
+        }
       }]);
     }();
 
@@ -11334,7 +11478,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       return _createClass(ApiService, [{
         key: "GenericServiceCallMethod",
         value: function GenericServiceCallMethod(callType, controlerActionName, token, data) {
-          var _this27 = this;
+          var _this28 = this;
 
           var myUrl = '';
           var myCallType = '';
@@ -11353,8 +11497,8 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                   headers: this.headers
                 }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["map"])(function (res) {
                   // $('#spinnerLoaderXhr').hide();
-                  _this27.ObjectSerilization = JSON.parse(res);
-                  return _this27.ObjectSerilization;
+                  _this28.ObjectSerilization = JSON.parse(res);
+                  return _this28.ObjectSerilization;
                 }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["catchError"])(function (e) {
                   // $('#spinnerLoaderXhr').hide();
                   if (e.status === 401) {
@@ -11374,8 +11518,8 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 headers: this.headers
               }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["map"])(function (res) {
                 // $('#spinnerLoaderXhr').hide();
-                _this27.ObjectSerilization = JSON.parse(res);
-                return _this27.ObjectSerilization;
+                _this28.ObjectSerilization = JSON.parse(res);
+                return _this28.ObjectSerilization;
               }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["catchError"])(function (e) {
                 // $('#spinnerLoaderXhr').hide();
                 if (e.status === 401) {
@@ -11397,7 +11541,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "PostFormData",
         value: function PostFormData(controlerActionName, data) {
-          var _this28 = this;
+          var _this29 = this;
 
           var myUrl = _environments_environment__WEBPACK_IMPORTED_MODULE_2__["environment"].DomainUrl + controlerActionName; // Do NOT set Content-Type header for FormData, browser will set it automatically with boundary
 
@@ -11408,8 +11552,8 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             responseType: 'text',
             headers: headers
           }).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["map"])(function (res) {
-            _this28.ObjectSerilization = JSON.parse(res);
-            return _this28.ObjectSerilization;
+            _this29.ObjectSerilization = JSON.parse(res);
+            return _this29.ObjectSerilization;
           }), Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_4__["catchError"])(function (e) {
             if (e.status === 401) {
               localStorage.clear();
@@ -11803,7 +11947,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /*#__PURE__*/
     function () {
       function TripService(apiService, apiEndPoints, globals) {
-        var _this29 = this;
+        var _this30 = this;
 
         _classCallCheck(this, TripService);
 
@@ -11812,9 +11956,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         this.globals = globals;
         this.getCurrencyRates().subscribe(function (res) {
           if (res.Status === true) {
-            _this29.globals.EUR = res.Data.EURO;
-            _this29.globals.SAR = res.Data.SAR;
-            _this29.globals.USD = res.Data.USD;
+            _this30.globals.EUR = res.Data.EURO;
+            _this30.globals.SAR = res.Data.SAR;
+            _this30.globals.USD = res.Data.USD;
           }
         }, function (err) {
           console.log(err);
@@ -12286,30 +12430,30 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var destination_r549 = ctx.$implicit;
+        var destination_r565 = ctx.$implicit;
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", destination_r549.Id, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", destination_r565.Id, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](destination_r549.PartialVisitPlace);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](destination_r565.PartialVisitPlace);
       }
     }
 
     function TravFooterComponent_a_14_Template(rf, ctx) {
       if (rf & 1) {
-        var _r552 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r568 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "a", 60);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function TravFooterComponent_a_14_Template_a_click_0_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r552);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r568);
 
-          var category_r550 = ctx.$implicit;
+          var category_r566 = ctx.$implicit;
 
-          var ctx_r551 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r567 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r551.firstFunction(category_r550);
+          return ctx_r567.firstFunction(category_r566);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
@@ -12320,11 +12464,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var category_r550 = ctx.$implicit;
+        var category_r566 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](category_r550.Name);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](category_r566.Name);
       }
     }
 
@@ -12340,13 +12484,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var trip_r553 = ctx.$implicit;
+        var trip_r569 = ctx.$implicit;
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/tripdetail/", trip_r553.TripBasicInfo.Id, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/tripdetail/", trip_r569.TripBasicInfo.Id, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](trip_r553.TripBasicInfo.Title);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](trip_r569.TripBasicInfo.Title);
       }
     }
 
@@ -12364,34 +12508,34 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var destination_r554 = ctx.$implicit;
+        var destination_r570 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", destination_r554.Id, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", destination_r570.Id, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](destination_r554.PartialVisitPlace);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](destination_r570.PartialVisitPlace);
       }
     }
 
     function TravFooterComponent_li_65_Template(rf, ctx) {
       if (rf & 1) {
-        var _r557 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r573 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "a", 60);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function TravFooterComponent_li_65_Template_a_click_1_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r557);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r573);
 
-          var category_r555 = ctx.$implicit;
+          var category_r571 = ctx.$implicit;
 
-          var ctx_r556 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r572 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r556.firstFunction(category_r555);
+          return ctx_r572.firstFunction(category_r571);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2);
@@ -12402,15 +12546,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var category_r555 = ctx.$implicit;
+        var category_r571 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", category_r555.Id, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/destination-trips/", category_r571.Id, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", category_r555.Name, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", category_r571.Name, " ");
       }
     }
 
@@ -12428,15 +12572,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var trip_r558 = ctx.$implicit;
+        var trip_r574 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/tripdetail/", trip_r558.TripBasicInfo.Id, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate1"]("routerLink", "/tripdetail/", trip_r574.TripBasicInfo.Id, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](trip_r558.TripBasicInfo.Title);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](trip_r574.TripBasicInfo.Title);
       }
     }
 
@@ -12477,33 +12621,33 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllTripCategories",
         value: function getAllTripCategories() {
-          var _this30 = this;
+          var _this31 = this;
 
           this.tripService.GetTripCategories().subscribe(function (data) {
             if (data.Status) {
-              _this30.TripCategories = data.Data.slice(0, 10);
+              _this31.TripCategories = data.Data.slice(0, 10);
             }
           });
         }
       }, {
         key: "getAllVisitPlace",
         value: function getAllVisitPlace() {
-          var _this31 = this;
+          var _this32 = this;
 
           this.tripService.GetVisitPlaces().subscribe(function (data) {
             if (data.Status === true) {
-              _this31.PlaceList = data.Data.slice(0, 10);
+              _this32.PlaceList = data.Data.slice(0, 10);
             }
           });
         }
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this32 = this;
+          var _this33 = this;
 
           this.tripService.GetLandingTrips().subscribe(function (data) {
             if (data.Status === true) {
-              _this32.TripList = data.Data.slice(0, 10);
+              _this33.TripList = data.Data.slice(0, 10);
             }
           });
         }
@@ -13105,18 +13249,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function TravHeaderComponent_a_45_Template(rf, ctx) {
       if (rf & 1) {
-        var _r538 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r554 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "a", 28);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function TravHeaderComponent_a_45_Template_a_click_0_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r538);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r554);
 
-          var lang_r536 = ctx.$implicit;
+          var lang_r552 = ctx.$implicit;
 
-          var ctx_r537 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r553 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r537.changeLanguage(lang_r536.code);
+          return ctx_r553.changeLanguage(lang_r552.code);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1);
@@ -13125,11 +13269,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var lang_r536 = ctx.$implicit;
+        var lang_r552 = ctx.$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](lang_r536.label);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](lang_r552.label);
       }
     }
 
@@ -13215,9 +13359,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r539 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r555 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("alt", ctx_r539.user.Name);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("alt", ctx_r555.user.Name);
       }
     }
 
@@ -13227,17 +13371,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r540 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r556 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r540.baseUrl + ctx_r540.user.ProfileImage, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("src", ctx_r556.baseUrl + ctx_r556.user.ProfileImage, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("alt", ctx_r540.user.Name);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpropertyInterpolate"]("alt", ctx_r556.user.Name);
       }
     }
 
     function TravHeaderComponent_li_48_Template(rf, ctx) {
       if (rf & 1) {
-        var _r542 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r558 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li", 36);
 
@@ -13340,11 +13484,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](36, "a", 54);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function TravHeaderComponent_li_48_Template_a_click_36_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r542);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r558);
 
-          var ctx_r541 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r557 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r541.logout();
+          return ctx_r557.logout();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](37, "i", 55);
@@ -13365,19 +13509,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r535 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r551 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r535.user.ProfileImage);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r551.user.ProfileImage);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r535.user.ProfileImage);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r551.user.ProfileImage);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind3"](5, 9, ctx_r535.user.Name, 0, 6), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind3"](5, 9, ctx_r551.user.Name, 0, 6), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
@@ -13409,7 +13553,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /*#__PURE__*/
     function () {
       function TravHeaderComponent(authService, globals, _authService, translate, router) {
-        var _this33 = this;
+        var _this34 = this;
 
         _classCallCheck(this, TravHeaderComponent);
 
@@ -13432,7 +13576,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         this.router.events.pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["filter"])(function (event) {
           return event instanceof _angular_router__WEBPACK_IMPORTED_MODULE_2__["NavigationEnd"];
         })).subscribe(function (event) {
-          _this33.hideAuthButtons = event.urlAfterRedirects.includes('/privacy-policy') || event.urlAfterRedirects.includes('/terms-of-service');
+          _this34.hideAuthButtons = event.urlAfterRedirects.includes('/privacy-policy') || event.urlAfterRedirects.includes('/terms-of-service');
         });
       }
 
@@ -13473,10 +13617,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "selectedLangLabel",
         get: function get() {
-          var _this34 = this;
+          var _this35 = this;
 
           var langObj = this.availableLangs.find(function (lang) {
-            return lang.code === _this34.selectedLang;
+            return lang.code === _this35.selectedLang;
           });
           return langObj ? langObj.label : '';
         }
@@ -13969,7 +14113,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       return _createClass(TokenInterceptorService, [{
         key: "intercept",
         value: function intercept(request, next) {
-          var _this35 = this;
+          var _this36 = this;
 
           this.totalRequests++;
           this.loadingService.setLoading(true);
@@ -13979,10 +14123,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             }
           });
           return next.handle(request).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_1__["finalize"])(function () {
-            _this35.totalRequests--;
+            _this36.totalRequests--;
 
-            if (_this35.totalRequests === 0) {
-              _this35.loadingService.setLoading(false);
+            if (_this36.totalRequests === 0) {
+              _this36.loadingService.setLoading(false);
             }
           }));
         }
@@ -15969,17 +16113,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "addToFavt",
         value: function addToFavt(event, id) {
-          var _this36 = this;
+          var _this37 = this;
 
           this.accService.addFavoriteTrip(id).subscribe(function (data) {
             if (data.Status === true) {
-              _this36.toastr.success(data.Message, 'Success!');
+              _this37.toastr.success(data.Message, 'Success!');
 
               event.target.remove();
 
-              _this36.getAllTrips();
+              _this37.getAllTrips();
             } else {
-              _this36.toastr.error(data.Message, 'Error!');
+              _this37.toastr.error(data.Message, 'Error!');
             }
           }, function (err) {});
         }
@@ -15995,59 +16139,59 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this37 = this;
+          var _this38 = this;
 
           this.tripSerivce.GetLandingTrips(this.currentPage).subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                if (_this37.TripList && _this37.TripList.length > 0) {
-                  _this37.TripList.push.apply(_this37.TripList, data.Data);
+                if (_this38.TripList && _this38.TripList.length > 0) {
+                  _this38.TripList.push.apply(_this38.TripList, data.Data);
 
-                  _this37.TripListConstant.push.apply(_this37.TripListConstant, data.Data);
+                  _this38.TripListConstant.push.apply(_this38.TripListConstant, data.Data);
                 } else {
-                  _this37.TripList = _this37.TripListConstant = data.Data;
+                  _this38.TripList = _this38.TripListConstant = data.Data;
                 }
 
-                _this37.currentPage = data.PageNo;
+                _this38.currentPage = data.PageNo;
 
-                _this37.TripList.map(function (trip) {
-                  trip.TripBasicInfo.Amount = _this37.UtilService.currencyConverter(_this37.globals.CURRENCY, trip.TripBasicInfo.Amount);
+                _this38.TripList.map(function (trip) {
+                  trip.TripBasicInfo.Amount = _this38.UtilService.currencyConverter(_this38.globals.CURRENCY, trip.TripBasicInfo.Amount);
                 }); // console.log(data.Data);
 
               }
             }
 
-            _this37.getFilterTrips();
+            _this38.getFilterTrips();
           });
         }
       }, {
         key: "getAllVisitPlace",
         value: function getAllVisitPlace() {
-          var _this38 = this;
+          var _this39 = this;
 
           var promise = new Promise(function (resolve, reject) {
-            _this38.tripSerivce.GetVisitPlaces().subscribe(function (data) {
+            _this39.tripSerivce.GetVisitPlaces().subscribe(function (data) {
               if (data) {
                 if (data.Status) {
-                  _this38.PlaceList = data.Data; // this.getFilterTrips();
+                  _this39.PlaceList = data.Data; // this.getFilterTrips();
                   // console.log(data.Data);
                 }
               }
             });
           }).then(function () {
-            _this38.getFilterTrips();
+            _this39.getFilterTrips();
           });
         }
       }, {
         key: "getAllTripCategories",
         value: function getAllTripCategories() {
-          var _this39 = this;
+          var _this40 = this;
 
           this.tripSerivce.GetTripCategories().subscribe(function (data) {
             // console.log(data.Data);
             if (data) {
               if (data.Status) {
-                _this39.TripCategories = data.Data; //  this.tripModalList = data.Data;
+                _this40.TripCategories = data.Data; //  this.tripModalList = data.Data;
                 // console.log('categories: ' + data.Data);
               }
             }
@@ -16175,14 +16319,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getFilterTrips",
         value: function getFilterTrips() {
-          var _this40 = this;
+          var _this41 = this;
 
           this.TripList = this.TripListConstant;
           var filteredTrips = []; // console.log('from' + this.fromId)
 
           if (this.fromId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.FromVistId == _this40.fromId) return true;
+              if (trip.TripBasicInfo.FromVistId == _this41.fromId) return true;
             });
           }
 
@@ -16190,13 +16334,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             console.log(this.toId);
             this.TripList = this.TripList.filter(function (trip) {
               console.log(trip.TripBasicInfo.ToVistId);
-              if (trip.TripBasicInfo.ToVistId == _this40.toId) return true;
+              if (trip.TripBasicInfo.ToVistId == _this41.toId) return true;
             });
           }
 
           if (this.categoryId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.CategoriesId == _this40.categoryId) return true;
+              if (trip.TripBasicInfo.CategoriesId == _this41.categoryId) return true;
             });
           }
 
@@ -16226,19 +16370,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.rating) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.AvgStars) <= Number(_this40.rating)) return true;
+              if (Number(trip.AvgStars) <= Number(_this41.rating)) return true;
             });
           }
 
           if (this.title) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this40.title.toLocaleLowerCase())) return true;
+              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this41.title.toLocaleLowerCase())) return true;
             });
           }
 
           if (this.TripDays) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Duration) <= Number(_this40.TripDays)) return true;
+              if (Number(trip.TripBasicInfo.Duration) <= Number(_this41.TripDays)) return true;
             });
           }
 
@@ -16262,13 +16406,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.maxPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.tripPrices.CurrentAmount) <= Number(_this40.maxPrice)) return true;
+              if (Number(trip.tripPrices.CurrentAmount) <= Number(_this41.maxPrice)) return true;
             });
           }
 
           if (this.minPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.tripPrices.CurrentAmount) >= Number(_this40.minPrice)) return true;
+              if (Number(trip.tripPrices.CurrentAmount) >= Number(_this41.minPrice)) return true;
             });
           }
         }
@@ -17182,11 +17326,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var data_r570 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
+        var data_r586 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]().$implicit;
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", data_r570.tripPrices.DiscountPercentage, "% OFF");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", data_r586.tripPrices.DiscountPercentage, "% OFF");
       }
     }
 
@@ -17256,7 +17400,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function DestinationTripsComponent_div_111_div_1_Template(rf, ctx) {
       if (rf & 1) {
-        var _r581 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r597 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
 
@@ -17481,13 +17625,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](76, "a", 104);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function DestinationTripsComponent_div_111_div_1_Template_a_click_76_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r581);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r597);
 
-          var data_r570 = ctx.$implicit;
+          var data_r586 = ctx.$implicit;
 
-          var ctx_r580 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+          var ctx_r596 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
-          return ctx_r580.navigateToDetails(data_r570.TripBasicInfo.Id);
+          return ctx_r596.navigateToDetails(data_r586.TripBasicInfo.Id);
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](77, "VIEW DETAILS");
@@ -17520,81 +17664,81 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var data_r570 = ctx.$implicit;
+        var data_r586 = ctx.$implicit;
 
-        var ctx_r569 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
-
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.tripPrices.DiscountPercentage);
+        var ctx_r585 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("src", ctx_r569.baseUrl + data_r570.TripBasicInfo.FeaturesImage, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.tripPrices.DiscountPercentage);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](data_r570.TripBasicInfo.Title);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("src", ctx_r585.baseUrl + data_r586.TripBasicInfo.FeaturesImage, _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵsanitizeUrl"]);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](data_r586.TripBasicInfo.Title);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("Host:", data_r570.TripBasicInfo.TripOperator, "");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("Host:", data_r586.TripBasicInfo.TripOperator, "");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.AvgStars > 1);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.AvgStars > 1);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.AvgStars > 2);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.AvgStars > 2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.AvgStars > 3);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.AvgStars > 3);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.AvgStars > 4);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.AvgStars > 4);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.AvgStars > 5);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.AvgStars > 5);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](27, 20, data_r570.TripBasicInfo.StartDateTime, "MMMM"), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](27, 20, data_r586.TripBasicInfo.StartDateTime, "MMMM"), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](30, 23, data_r570.TripBasicInfo.StartDateTime, "d"), "th,");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](30, 23, data_r586.TripBasicInfo.StartDateTime, "d"), "th,");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](32, 26, data_r570.TripBasicInfo.StartDateTime, "yyyy"), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind2"](32, 26, data_r586.TripBasicInfo.StartDateTime, "yyyy"), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](6);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", data_r570.TripBasicInfo.Duration, " Day ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", data_r586.TripBasicInfo.Duration, " Day ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](8);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"]("", data_r570.TripBasicInfo.FromPlaceName, ", ", data_r570.TripBasicInfo.FromCountryName, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"]("", data_r586.TripBasicInfo.FromPlaceName, ", ", data_r586.TripBasicInfo.FromCountryName, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](7);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", data_r570.TripBasicInfo.ToPlaceName, ", ", data_r570.TripBasicInfo.ToCountryName, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", data_r586.TripBasicInfo.ToPlaceName, ", ", data_r586.TripBasicInfo.ToCountryName, " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.Faclities.Accommodiation);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.Faclities.Accommodiation);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r570.Faclities.Transportation);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", data_r586.Faclities.Transportation);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](17);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](73, 29, data_r570.TripBasicInfo.Amount));
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵpipeBind1"](73, 29, data_r586.TripBasicInfo.Amount));
       }
     }
 
@@ -17608,11 +17752,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r567 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r583 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r567.TripList);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r583.TripList);
       }
     }
 
@@ -17634,7 +17778,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /*#__PURE__*/
     function () {
       function DestinationTripsComponent(tripSerivce, route, toastr, router) {
-        var _this41 = this;
+        var _this42 = this;
 
         _classCallCheck(this, DestinationTripsComponent);
 
@@ -17648,7 +17792,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         this.PlaceList = [];
         this.PlaceListTest = [];
         this.route.params.subscribe(function (val) {
-          _this41.locationId = val.id;
+          _this42.locationId = val.id;
         });
       }
 
@@ -17670,15 +17814,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this42 = this;
+          var _this43 = this;
 
           this.tripSerivce.getTripByPlaceId(this.locationId).subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                _this42.TripList = data.Data;
+                _this43.TripList = data.Data;
                 console.log(data.Data);
               } else {
-                _this42.toastr.info('There is no trip for this location please choose another', 'No content!');
+                _this43.toastr.info('There is no trip for this location please choose another', 'No content!');
               }
             }
           });
@@ -18537,12 +18681,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getLocations",
         value: function getLocations() {
-          var _this43 = this;
+          var _this44 = this;
 
           this.tripSerivce.GetVisitPlaces().subscribe(function (data) {
-            _this43.locations = data.Data; //this will be used in ui too when featured flags are available in api.
+            _this44.locations = data.Data; //this will be used in ui too when featured flags are available in api.
 
-            _this43.locationsDummy = _this43.locations.map(function (el) {
+            _this44.locationsDummy = _this44.locations.map(function (el) {
               if (Math.random() * 10 < 3) {
                 return Object.assign(Object.assign({}, el), {
                   isFeatured: true
@@ -18553,9 +18697,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 });
               }
             });
-            _this43.trendingLocations = _this43.locationsDummy.slice(0, 5);
-            _this43.allFeaturedLocations = _this43.trendingLocations;
-            _this43.allLocations = _this43.locationsDummy;
+            _this44.trendingLocations = _this44.locationsDummy.slice(0, 5);
+            _this44.allFeaturedLocations = _this44.trendingLocations;
+            _this44.allLocations = _this44.locationsDummy;
           }, function (error) {//error case
           });
         }
@@ -19121,7 +19265,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "Recover",
         value: function Recover() {
-          var _this44 = this;
+          var _this45 = this;
 
           debugger;
           this.submitted = true;
@@ -19133,15 +19277,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           if (this.loginForm.valid) {
             this.authService.recoverPass(this.loginForm.value.username).subscribe(function (data) {
               if (data.Status) {
-                _this44.submitted = false;
+                _this45.submitted = false;
 
-                _this44.toastr.success(data.Message, "Success"); // Redirect to login page on success
+                _this45.toastr.success(data.Message, "Success"); // Redirect to login page on success
                 // Assuming you have Router injected as 'private router: Router'
 
 
-                _this44.router.navigate(["/login"]);
+                _this45.router.navigate(["/login"]);
               } else {
-                _this44.toastr.error(data.Message, "Sorry");
+                _this45.toastr.error(data.Message, "Sorry");
               }
             });
           }
@@ -20250,7 +20394,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /*#__PURE__*/
     function () {
       function HomeComponent(platform, eventEmitterService, tripSerivce, accService, httpClient, loaderService, route, toastr, UtilService, globals) {
-        var _this45 = this;
+        var _this46 = this;
 
         _classCallCheck(this, HomeComponent);
 
@@ -20299,8 +20443,8 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         this.PlaceList = [];
         this.PlaceListTest = [];
         this.route.params.subscribe(function (val) {
-          _this45.TripList = [];
-          _this45.locationId = val.id;
+          _this46.TripList = [];
+          _this46.locationId = val.id;
         });
         this.getAllVisitPlace();
       }
@@ -20308,7 +20452,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       return _createClass(HomeComponent, [{
         key: "ngOnInit",
         value: function ngOnInit() {
-          var _this46 = this;
+          var _this47 = this;
 
           this.innerWidth = window.innerWidth;
           console.log(innerWidth);
@@ -20328,9 +20472,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.eventEmitterService.subsVar == undefined) {
             this.eventEmitterService.subsVar = this.eventEmitterService.invokeFirstComponentFunction.subscribe(function (data) {
-              _this46.categoryId = data.cat_id;
+              _this47.categoryId = data.cat_id;
 
-              _this46.getFilterTrips();
+              _this47.getFilterTrips();
             });
           } //if(!this.locationId)
 
@@ -20350,15 +20494,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "addToFavt",
         value: function addToFavt(event, id) {
-          var _this47 = this;
+          var _this48 = this;
 
           this.accService.addFavoriteTrip(id).subscribe(function (data) {
             if (data.Status === true) {
-              _this47.toastr.success(data.Message, 'Success!');
+              _this48.toastr.success(data.Message, 'Success!');
 
               event.target.remove();
             } else {
-              _this47.toastr.error(data.Message, 'Error!');
+              _this48.toastr.error(data.Message, 'Error!');
             }
           }, function (err) {});
         }
@@ -20506,12 +20650,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getHomeCounters",
         value: function getHomeCounters() {
-          var _this48 = this;
+          var _this49 = this;
 
           this.tripSerivce.GetHomeCounters().subscribe(function (data) {
             // console.log(data)
             if (data.Status === true) {
-              _this48.HomeCounter = data.Data;
+              _this49.HomeCounter = data.Data;
             } // console.log(this.HomeCounter)
 
           });
@@ -20519,26 +20663,26 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getFilterTrips",
         value: function getFilterTrips() {
-          var _this49 = this;
+          var _this50 = this;
 
           this.TripList = this.TripListConstant;
 
           if (this.fromId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.FromVistId == _this49.fromId) return true;
+              if (trip.TripBasicInfo.FromVistId == _this50.fromId) return true;
             });
           }
 
           if (this.toId) {
             this.TripList = this.TripList.filter(function (trip) {
               console.log(trip.TripBasicInfo.ToVistId);
-              if (trip.TripBasicInfo.ToVistId == _this49.toId) return true;
+              if (trip.TripBasicInfo.ToVistId == _this50.toId) return true;
             });
           }
 
           if (this.categoryId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.CategoriesId == _this49.categoryId) return true;
+              if (trip.TripBasicInfo.CategoriesId == _this50.categoryId) return true;
             });
           }
 
@@ -20568,65 +20712,65 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.rating) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.AvgStars) <= Number(_this49.rating)) return true;
+              if (Number(trip.AvgStars) <= Number(_this50.rating)) return true;
             });
           }
 
           if (this.title) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this49.title.toLocaleLowerCase())) return true;
+              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this50.title.toLocaleLowerCase())) return true;
             });
           }
 
           if (this.TripDays) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Duration) <= Number(_this49.TripDays)) return true;
+              if (Number(trip.TripBasicInfo.Duration) <= Number(_this50.TripDays)) return true;
             });
           }
 
           if (this.maxPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) <= Number(_this49.maxPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) <= Number(_this50.maxPrice)) return true;
             });
           }
 
           if (this.minPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) >= Number(_this49.minPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) >= Number(_this50.minPrice)) return true;
             });
           }
         }
       }, {
         key: "getAllTripCategories",
         value: function getAllTripCategories() {
-          var _this50 = this;
+          var _this51 = this;
 
           this.tripSerivce.GetTripCategories().subscribe(function (data) {
             if (data.Status) {
-              _this50.TripCategories = data.Data;
+              _this51.TripCategories = data.Data;
             }
           });
         }
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this51 = this;
+          var _this52 = this;
 
           if (this.locationId) {
             this.tripSerivce.getTripByPlaceId(this.locationId, this.currentPage).subscribe(function (data) {
               if (data.Status) {
-                if (_this51.TripList && _this51.TripList.length > 0) {
-                  _this51.TripList.push.apply(_this51.TripList, data.Data);
+                if (_this52.TripList && _this52.TripList.length > 0) {
+                  _this52.TripList.push.apply(_this52.TripList, data.Data);
 
-                  _this51.TripListConstant.push.apply(_this51.TripListConstant, data.Data);
+                  _this52.TripListConstant.push.apply(_this52.TripListConstant, data.Data);
                 } else {
-                  _this51.TripList = _this51.TripListConstant = data.Data;
+                  _this52.TripList = _this52.TripListConstant = data.Data;
                 }
 
-                _this51.currentPage = data.PageNo;
+                _this52.currentPage = data.PageNo;
 
-                _this51.TripList.map(function (trip) {
-                  trip.TripBasicInfo.Amount = _this51.UtilService.currencyConverter(_this51.globals.CURRENCY, trip.TripBasicInfo.Amount);
+                _this52.TripList.map(function (trip) {
+                  trip.TripBasicInfo.Amount = _this52.UtilService.currencyConverter(_this52.globals.CURRENCY, trip.TripBasicInfo.Amount);
                 });
               } else {// this.toastr.error('There is no more trips for this location.');
               }
@@ -20634,18 +20778,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           } else {
             this.tripSerivce.GetLandingTrips(this.currentPage).subscribe(function (data) {
               if (data.Status) {
-                if (_this51.TripList && _this51.TripList.length > 0) {
-                  _this51.TripList.push.apply(_this51.TripList, data.Data);
+                if (_this52.TripList && _this52.TripList.length > 0) {
+                  _this52.TripList.push.apply(_this52.TripList, data.Data);
 
-                  _this51.TripListConstant.push.apply(_this51.TripListConstant, data.Data);
+                  _this52.TripListConstant.push.apply(_this52.TripListConstant, data.Data);
                 } else {
-                  _this51.TripList = _this51.TripListConstant = data.Data;
+                  _this52.TripList = _this52.TripListConstant = data.Data;
                 }
 
-                _this51.currentPage = data.PageNo;
+                _this52.currentPage = data.PageNo;
 
-                _this51.TripList.map(function (trip) {
-                  trip.TripBasicInfo.Amount = _this51.UtilService.currencyConverter(_this51.globals.CURRENCY, trip.TripBasicInfo.Amount);
+                _this52.TripList.map(function (trip) {
+                  trip.TripBasicInfo.Amount = _this52.UtilService.currencyConverter(_this52.globals.CURRENCY, trip.TripBasicInfo.Amount);
                 });
               }
             });
@@ -20654,18 +20798,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllVisitPlace",
         value: function getAllVisitPlace() {
-          var _this52 = this;
+          var _this53 = this;
 
           this.tripSerivce.GetVisitPlaces().subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                _this52.PlaceList = data.Data;
+                _this53.PlaceList = data.Data;
 
-                _this52.PlaceList.forEach(function (x) {
+                _this53.PlaceList.forEach(function (x) {
                   x.ImgPath = "https://services.tripjero.com/".concat(x.ImgPath);
                 });
 
-                _this52.getCarouselHTML();
+                _this53.getCarouselHTML();
               }
             }
           });
@@ -21868,10 +22012,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "signInWithFB",
         value: function signInWithFB() {
-          var _this53 = this;
+          var _this54 = this;
 
           this.auth.signIn(angularx_social_login__WEBPACK_IMPORTED_MODULE_3__["FacebookLoginProvider"].PROVIDER_ID).then(function (data) {
-            _this53.authService.SocialLogin({
+            _this54.authService.SocialLogin({
               provider: 'fb',
               role_id: 4,
               token: data.authToken
@@ -21879,9 +22023,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               if (data.Status) {
                 localStorage.setItem('token', data.Data.access_token);
 
-                _this53.authService.getProfile('/');
+                _this54.authService.getProfile('/');
               } else {
-                _this53.toas.error("Something went wrong please try again..");
+                _this54.toas.error("Something went wrong please try again..");
               }
             });
           })["catch"](function (err) {});
@@ -21889,12 +22033,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "signInWithGoogle",
         value: function signInWithGoogle() {
-          var _this54 = this;
+          var _this55 = this;
 
           this.auth.signIn(angularx_social_login__WEBPACK_IMPORTED_MODULE_3__["GoogleLoginProvider"].PROVIDER_ID).then(function (data) {
             debugger;
 
-            _this54.authService.SocialLogin({
+            _this55.authService.SocialLogin({
               provider: 'google',
               role_id: 4,
               token: data.idToken
@@ -21904,9 +22048,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               if (data.Status) {
                 localStorage.setItem('token', data.Data.access_token);
 
-                _this54.authService.getProfile('/');
+                _this55.authService.getProfile('/');
               } else {
-                _this54.toas.error("Something went wrong please try again..");
+                _this55.toas.error("Something went wrong please try again..");
               }
             });
           })["catch"](function (err) {
@@ -23740,22 +23884,22 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllOperators",
         value: function getAllOperators() {
-          var _this55 = this;
+          var _this56 = this;
 
           this.tripSerivce.getAllOperators().subscribe(function (data) {
             if (data.Status) {
-              _this55.operators = data.Data; // console.log( this.operators.ScheduleTrips )
+              _this56.operators = data.Data; // console.log( this.operators.ScheduleTrips )
               // this.operators.ScheduleTrips.map( trip => { console.log( trip ); trip.tripPrices.CurrentAmount = this.UtilService.currencyConverter( this.globals.CURRENCY, trip.tripPrices.CurrentAmount ) } );
 
               var trips = [];
-              var _this = _this55;
+              var _this = _this56;
 
-              _this55.operators.forEach(function (operator, key) {
+              _this56.operators.forEach(function (operator, key) {
                 if (operator.ScheduleTrips) {
                   operator.ScheduleTrips.forEach(function (trip, key) {
                     // console.log( trip )
                     // console.log( trip.tripPrices.CurrentAmount )
-                    trip.tripPrices.CurrentAmount = _this55.UtilService.currencyConverter(_this55.globals.CURRENCY, trip.tripPrices.CurrentAmount);
+                    trip.tripPrices.CurrentAmount = _this56.UtilService.currencyConverter(_this56.globals.CURRENCY, trip.tripPrices.CurrentAmount);
                     trips[key] = trip;
                   }); // console.log(trips)
 
@@ -23763,7 +23907,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 }
               });
 
-              _this55.constantOperators = _this55.operators; // this.operators.map( trip => { trip.TripBasicInfo.Amount = this.UtilService.currencyConverter( this.globals.CURRENCY, trip.TripBasicInfo.Amount ) } )
+              _this56.constantOperators = _this56.operators; // this.operators.map( trip => { trip.TripBasicInfo.Amount = this.UtilService.currencyConverter( this.globals.CURRENCY, trip.TripBasicInfo.Amount ) } )
             }
           }, function (error) {});
         }
@@ -24265,47 +24409,47 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getOperatorInfoById",
         value: function getOperatorInfoById() {
-          var _this56 = this;
+          var _this57 = this;
 
           this.tripService.getTripOperatorByOperatortId(this.operatorId).subscribe(function (data) {
             console.log(data);
 
             if (data.Status) {
-              _this56.operator = data.Data;
+              _this57.operator = data.Data;
             }
           }, function (error) {});
         }
       }, {
         key: "getUpcomingTrips",
         value: function getUpcomingTrips() {
-          var _this57 = this;
+          var _this58 = this;
 
           this.tripService.getTripOperatorByOperatortIdStatusId(this.operatorId, 3, this.currentpage, 10).subscribe(function (data) {
             if (data.Status) {
-              if (_this57.sheduledTrip.length > 0) {
-                _this57.sheduledTrip.push.apply(_this57.sheduledTrip, data.Data);
+              if (_this58.sheduledTrip.length > 0) {
+                _this58.sheduledTrip.push.apply(_this58.sheduledTrip, data.Data);
               } else {
-                _this57.sheduledTrip = data.Data;
+                _this58.sheduledTrip = data.Data;
               }
 
-              _this57.currentpage = data.PageNo;
+              _this58.currentpage = data.PageNo;
             }
           }, function (error) {});
         }
       }, {
         key: "getCompleteTrips",
         value: function getCompleteTrips() {
-          var _this58 = this;
+          var _this59 = this;
 
           this.tripService.getTripOperatorByOperatortIdStatusId(this.operatorId, 1, this.currentpageofcompletTrip, 10).subscribe(function (data) {
             if (data.Status) {
-              if (_this58.completeTrips.length > 0) {
-                _this58.completeTrips.push.apply(_this58.completeTrips, data.Data);
+              if (_this59.completeTrips.length > 0) {
+                _this59.completeTrips.push.apply(_this59.completeTrips, data.Data);
               } else {
-                _this58.completeTrips = data.Data;
+                _this59.completeTrips = data.Data;
               }
 
-              _this58.currentpageofcompletTrip = data.PageNo;
+              _this59.currentpageofcompletTrip = data.PageNo;
             }
           }, function (error) {});
         }
@@ -24605,7 +24749,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function PaymentResultComponent_div_3_Template(rf, ctx) {
       if (rf & 1) {
-        var _r515 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r531 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 3);
 
@@ -24640,11 +24784,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](11, "button", 16);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentResultComponent_div_3_Template_button_click_11_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r515);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r531);
 
-          var ctx_r514 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r530 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r514.handleGoToPayment();
+          return ctx_r530.handleGoToPayment();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](12, " Try Again ");
@@ -24654,11 +24798,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "button", 17);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentResultComponent_div_3_Template_button_click_13_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r515);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r531);
 
-          var ctx_r516 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r532 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r516.handleGoToMyBookings();
+          return ctx_r532.handleGoToMyBookings();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](14, " My Bookings ");
@@ -24675,17 +24819,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r511 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r527 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](9);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r511.error);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r527.error);
       }
     }
 
     function PaymentResultComponent_div_4_Template(rf, ctx) {
       if (rf & 1) {
-        var _r518 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r534 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 3);
 
@@ -24702,11 +24846,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "button", 16);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentResultComponent_div_4_Template_button_click_5_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r518);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r534);
 
-          var ctx_r517 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r533 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r517.handleGoToMyBookings();
+          return ctx_r533.handleGoToMyBookings();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](6, " My Bookings ");
@@ -24761,11 +24905,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r521 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r537 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r521.paymentResult.Amount, " ", ctx_r521.paymentResult.Currency || "SAR", " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate2"](" ", ctx_r537.paymentResult.Amount, " ", ctx_r537.paymentResult.Currency || "SAR", " ");
       }
     }
 
@@ -24789,11 +24933,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r522 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r538 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r522.paymentResult.PaymentId, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r538.paymentResult.PaymentId, " ");
       }
     }
 
@@ -24817,11 +24961,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r523 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r539 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r523.paymentResult.CheckoutId, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r539.paymentResult.CheckoutId, " ");
       }
     }
 
@@ -24845,11 +24989,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r524 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r540 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r524.paymentResult.ResultCode, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r540.paymentResult.ResultCode, " ");
       }
     }
 
@@ -24873,26 +25017,26 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r525 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r541 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r525.paymentResult.PaymentType, " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r541.paymentResult.PaymentType, " ");
       }
     }
 
     function PaymentResultComponent_div_5_button_25_Template(rf, ctx) {
       if (rf & 1) {
-        var _r528 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r544 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "button", 43);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentResultComponent_div_5_button_25_Template_button_click_0_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r528);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r544);
 
-          var ctx_r527 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+          var ctx_r543 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
-          return ctx_r527.handleGoToPayment();
+          return ctx_r543.handleGoToPayment();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](1, " Try Payment Again ");
@@ -24903,7 +25047,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function PaymentResultComponent_div_5_Template(rf, ctx) {
       if (rf & 1) {
-        var _r530 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r546 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 3);
 
@@ -24978,11 +25122,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](26, "button", 35);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentResultComponent_div_5_Template_button_click_26_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r530);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r546);
 
-          var ctx_r529 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r545 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r529.handleGoToMyBookings();
+          return ctx_r545.handleGoToMyBookings();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](27);
@@ -24999,67 +25143,67 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r513 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r529 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.IsSuccess);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.IsSuccess);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r513.paymentResult.IsSuccess);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r529.paymentResult.IsSuccess);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵstyleProp"]("color", ctx_r513.paymentResult.IsSuccess ? "#00A991" : "#dc3545");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵstyleProp"]("color", ctx_r529.paymentResult.IsSuccess ? "#00A991" : "#dc3545");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r513.paymentResult.IsSuccess ? "Payment Successful!" : "Payment Failed", " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r529.paymentResult.IsSuccess ? "Payment Successful!" : "Payment Failed", " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r513.paymentResult.ResultDescription || (ctx_r513.paymentResult.IsSuccess ? "Your payment has been processed successfully." : "Your payment could not be processed."), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r529.paymentResult.ResultDescription || (ctx_r529.paymentResult.IsSuccess ? "Your payment has been processed successfully." : "Your payment could not be processed."), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](8);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵstyleProp"]("color", ctx_r513.paymentResult.Status === "authorized" ? "#00A991" : ctx_r513.paymentResult.Status === "pending" ? "#ffc107" : "#dc3545");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵstyleProp"]("color", ctx_r529.paymentResult.Status === "authorized" ? "#00A991" : ctx_r529.paymentResult.Status === "pending" ? "#ffc107" : "#dc3545");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r513.paymentResult.Status.charAt(0).toUpperCase() + ctx_r513.paymentResult.Status.slice(1), " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r529.paymentResult.Status.charAt(0).toUpperCase() + ctx_r529.paymentResult.Status.slice(1), " ");
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.Amount);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.Amount);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.PaymentId);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.PaymentId);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.CheckoutId);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.CheckoutId);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.ResultCode);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.ResultCode);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r513.paymentResult.PaymentType);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r529.paymentResult.PaymentType);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r513.paymentResult.IsSuccess);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx_r529.paymentResult.IsSuccess);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassProp"]("jero-btn-primary", ctx_r513.paymentResult.IsSuccess)("jero-btn-secondary", !ctx_r513.paymentResult.IsSuccess);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassProp"]("jero-btn-primary", ctx_r529.paymentResult.IsSuccess)("jero-btn-secondary", !ctx_r529.paymentResult.IsSuccess);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r513.paymentResult.IsSuccess ? "View My Bookings" : "My Bookings", " ");
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"](" ", ctx_r529.paymentResult.IsSuccess ? "View My Bookings" : "My Bookings", " ");
       }
     } // Module-level flag to persist across component remounts
 
@@ -25086,15 +25230,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       return _createClass(PaymentResultComponent, [{
         key: "ngOnInit",
         value: function ngOnInit() {
-          var _this59 = this;
+          var _this60 = this;
 
           // Hide header and footer immediately and after a delay to ensure they're rendered
           this.hideHeaderFooter();
           setTimeout(function () {
-            _this59.hideHeaderFooter();
+            _this60.hideHeaderFooter();
           }, 100);
           setTimeout(function () {
-            _this59.hideHeaderFooter();
+            _this60.hideHeaderFooter();
           }, 500); // Prevent multiple API calls
 
           if (paymentResultApiCalled || this.isCallingApi) {
@@ -25167,7 +25311,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "verifyPayment",
         value: function verifyPayment(id, resourcePath) {
-          var _this60 = this;
+          var _this61 = this;
 
           this.loading = true;
           this.error = null;
@@ -25179,21 +25323,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             console.log('PaymentResult API response:', response);
 
             if (response.Status) {
-              _this60.paymentResult = _this60.normalizePaymentResult(response);
+              _this61.paymentResult = _this61.normalizePaymentResult(response);
             } else {
-              _this60.error = response.Message || 'Failed to verify payment';
-              _this60.paymentResult = null;
+              _this61.error = response.Message || 'Failed to verify payment';
+              _this61.paymentResult = null;
             }
 
-            _this60.isCallingApi = false;
-            _this60.loading = false;
+            _this61.isCallingApi = false;
+            _this61.loading = false;
           }, function (err) {
             var _a;
 
             console.error('Error verifying payment:', err);
-            _this60.error = ((_a = err.error) === null || _a === void 0 ? void 0 : _a.Message) || 'Failed to verify payment. Please try again.';
-            _this60.isCallingApi = false;
-            _this60.loading = false;
+            _this61.error = ((_a = err.error) === null || _a === void 0 ? void 0 : _a.Message) || 'Failed to verify payment. Please try again.';
+            _this61.isCallingApi = false;
+            _this61.loading = false;
             paymentResultApiCalled = false;
           });
         }
@@ -25400,7 +25544,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function PaymentWidgetComponent_div_1_Template(rf, ctx) {
       if (rf & 1) {
-        var _r563 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r579 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 2);
 
@@ -25417,11 +25561,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "button", 10);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentWidgetComponent_div_1_Template_button_click_5_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r563);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r579);
 
-          var ctx_r562 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r578 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r562.onCancel();
+          return ctx_r578.onCancel();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](6, " Go Back ");
@@ -25436,11 +25580,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r560 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r576 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](4);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r560.error);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r576.error);
       }
     }
 
@@ -25458,11 +25602,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r564 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r580 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r564.error);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](ctx_r580.error);
       }
     }
 
@@ -25508,15 +25652,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r561 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r577 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r561.error);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r577.error);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r561.loading);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r577.loading);
       }
     }
 
@@ -25552,21 +25696,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "ngAfterViewInit",
         value: function ngAfterViewInit() {
-          var _this61 = this;
+          var _this62 = this;
 
           // Wait for view to be fully initialized
           setTimeout(function () {
             // If checkoutId is already available, try loading widget
-            if (_this61.checkoutId && _this61.formContainer && _this61.formContainer.nativeElement) {
-              console.log('ViewChild ready, loading widget with checkoutId:', _this61.checkoutId);
+            if (_this62.checkoutId && _this62.formContainer && _this62.formContainer.nativeElement) {
+              console.log('ViewChild ready, loading widget with checkoutId:', _this62.checkoutId);
 
-              _this61.loadPaymentWidget();
-            } else if (_this61.checkoutId) {
+              _this62.loadPaymentWidget();
+            } else if (_this62.checkoutId) {
               console.log('Waiting for formContainer to be ready...'); // Retry after a delay if formContainer is not ready yet
 
               setTimeout(function () {
-                if (_this61.formContainer && _this61.formContainer.nativeElement) {
-                  _this61.loadPaymentWidget();
+                if (_this62.formContainer && _this62.formContainer.nativeElement) {
+                  _this62.loadPaymentWidget();
                 }
               }, 300);
             }
@@ -25580,7 +25724,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "createCheckoutId",
         value: function createCheckoutId() {
-          var _this62 = this;
+          var _this63 = this;
 
           if (this.hasCreatedCheckout || this.isCreatingCheckout) {
             console.log('CreateCheckoutId already called or in progress');
@@ -25613,40 +25757,40 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
               console.log('Checkout ID created:', checkoutIdValue);
               console.log('Integrity:', integrityValue);
-              _this62.hasCreatedCheckout = true;
-              _this62.isCreatingCheckout = false;
-              _this62.checkoutId = checkoutIdValue;
-              _this62.integrity = integrityValue; // Trigger change detection to ensure *ngIf renders the form container
+              _this63.hasCreatedCheckout = true;
+              _this63.isCreatingCheckout = false;
+              _this63.checkoutId = checkoutIdValue;
+              _this63.integrity = integrityValue; // Trigger change detection to ensure *ngIf renders the form container
 
-              _this62.cdr.detectChanges(); // Load widget after checkout ID is ready and view is updated
+              _this63.cdr.detectChanges(); // Load widget after checkout ID is ready and view is updated
               // Use setTimeout to ensure formContainer is rendered in DOM
 
 
               setTimeout(function () {
                 console.log('Checkout ID received, attempting to load widget...');
 
-                _this62.loadPaymentWidget();
+                _this63.loadPaymentWidget();
               }, 500);
             } else {
-              _this62.error = response.Message || 'Failed to create checkout ID';
-              _this62.loading = false;
-              _this62.hasCreatedCheckout = false;
-              _this62.isCreatingCheckout = false;
+              _this63.error = response.Message || 'Failed to create checkout ID';
+              _this63.loading = false;
+              _this63.hasCreatedCheckout = false;
+              _this63.isCreatingCheckout = false;
             }
           }, function (err) {
             var _a;
 
             console.error('Error creating checkout ID:', err);
-            _this62.error = ((_a = err.error) === null || _a === void 0 ? void 0 : _a.Message) || 'Failed to create checkout ID. Please try again.';
-            _this62.loading = false;
-            _this62.hasCreatedCheckout = false;
-            _this62.isCreatingCheckout = false;
+            _this63.error = ((_a = err.error) === null || _a === void 0 ? void 0 : _a.Message) || 'Failed to create checkout ID. Please try again.';
+            _this63.loading = false;
+            _this63.hasCreatedCheckout = false;
+            _this63.isCreatingCheckout = false;
           });
         }
       }, {
         key: "loadPaymentWidget",
         value: function loadPaymentWidget() {
-          var _this63 = this;
+          var _this64 = this;
 
           if (!this.checkoutId) {
             console.warn('Cannot load payment widget: checkoutId is missing');
@@ -25662,17 +25806,17 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             console.warn('FormContainer not ready yet, triggering change detection and retrying...');
             this.cdr.detectChanges();
             setTimeout(function () {
-              if (_this63.checkoutId) {
+              if (_this64.checkoutId) {
                 // Re-check ViewChild after change detection
-                if (_this63.formContainer && _this63.formContainer.nativeElement) {
+                if (_this64.formContainer && _this64.formContainer.nativeElement) {
                   console.log('FormContainer now available after change detection');
 
-                  _this63.loadPaymentWidget();
+                  _this64.loadPaymentWidget();
                 } else {
                   console.warn('FormContainer still not available, retrying...');
                   setTimeout(function () {
-                    if (_this63.checkoutId) {
-                      _this63.loadPaymentWidget();
+                    if (_this64.checkoutId) {
+                      _this64.loadPaymentWidget();
                     }
                   }, 300);
                 }
@@ -25730,14 +25874,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           this.hyperPayScript.onload = function () {
             console.log('HyperPay script loaded successfully');
             console.log('Checking if form exists in DOM:', document.querySelector('.paymentWidgets'));
-            _this63.scriptLoaded = true;
+            _this64.scriptLoaded = true;
 
-            _this63.add3DSecureScript();
+            _this64.add3DSecureScript();
 
-            _this63.loading = false; // Force background color on widget elements after script loads
+            _this64.loading = false; // Force background color on widget elements after script loads
 
             setTimeout(function () {
-              _this63.applyWidgetBackgroundColor();
+              _this64.applyWidgetBackgroundColor();
 
               var formCheck = document.querySelector('.paymentWidgets');
               console.log('Form check after script load:', formCheck);
@@ -25748,15 +25892,15 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             }, 500); // Apply again after a delay to ensure all elements are rendered
 
             setTimeout(function () {
-              _this63.applyWidgetBackgroundColor();
+              _this64.applyWidgetBackgroundColor();
             }, 1000);
           };
 
           this.hyperPayScript.onerror = function (err) {
             console.error('Failed to load HyperPay script:', err);
-            console.error('Script src was:', _this63.hyperPayScript.src);
-            _this63.error = 'Failed to load payment widget. Please try again.';
-            _this63.loading = false;
+            console.error('Script src was:', _this64.hyperPayScript.src);
+            _this64.error = 'Failed to load payment widget. Please try again.';
+            _this64.loading = false;
           }; // Append script to document head (MUST be after form is in DOM)
 
 
@@ -25995,13 +26139,25 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /* harmony import */
 
 
-    var _angular_common__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(
+    var src_app_services_acc_service_acc_service__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(
+    /*! src/app/services/acc_service/acc.service */
+    "./src/app/services/acc_service/acc.service.ts");
+    /* harmony import */
+
+
+    var src_app_services_trip_service_trip_service__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(
+    /*! src/app/services/trip_service/trip.service */
+    "./src/app/services/trip_service/trip.service.ts");
+    /* harmony import */
+
+
+    var _angular_common__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(
     /*! @angular/common */
     "./node_modules/@angular/common/__ivy_ngcc__/fesm2015/common.js");
     /* harmony import */
 
 
-    var src_app_trav_components_payment_payment_widget_payment_widget_component__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(
+    var src_app_trav_components_payment_payment_widget_payment_widget_component__WEBPACK_IMPORTED_MODULE_8__ = __webpack_require__(
     /*! src/app/trav_components/payment/payment-widget/payment-widget.component */
     "./src/app/trav_components/payment/payment-widget/payment-widget.component.ts");
 
@@ -26017,29 +26173,29 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
     function PaymentComponent_div_13_div_12_Template(rf, ctx) {
       if (rf & 1) {
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 34);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 21);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, PaymentComponent_div_13_div_12_div_1_Template, 2, 0, "div", 35);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](1, PaymentComponent_div_13_div_12_div_1_Template, 2, 0, "div", 11);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
 
       if (rf & 2) {
-        var ctx_r502 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+        var ctx_r510 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r502.paymentForm.get("bookingId") && ctx_r502.paymentForm.get("bookingId").errors && ctx_r502.paymentForm.get("bookingId").errors.required);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r510.paymentForm.get("bookingId") && ctx_r510.paymentForm.get("bookingId").errors && ctx_r510.paymentForm.get("bookingId").errors.required);
       }
     }
 
     function PaymentComponent_div_13_Template(rf, ctx) {
       if (rf & 1) {
-        var _r505 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r513 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 26);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 13);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h3", 27);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h3", 14);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "Payment Information");
 
@@ -26051,31 +26207,31 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "form", 28);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "form", 15);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("ngSubmit", function PaymentComponent_div_13_Template_form_ngSubmit_5_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r505);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r513);
 
-          var ctx_r504 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r512 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r504.handleProceedToPayment();
+          return ctx_r512.handleProceedToPayment();
         });
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 29);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 16);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "input", 30);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "input", 17);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("keyup.enter", function PaymentComponent_div_13_Template_input_keyup_enter_7_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r505);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r513);
 
-          var ctx_r506 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r514 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r506.handleProceedToPayment();
+          return ctx_r514.handleProceedToPayment();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "label", 31);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "label", 18);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](9, "Booking ID");
 
@@ -26087,13 +26243,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](12, PaymentComponent_div_13_div_12_Template, 2, 1, "div", 32);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](12, PaymentComponent_div_13_div_12_Template, 2, 1, "div", 19);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "div", 27);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "div", 14);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](14, "button", 33);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](14, "button", 20);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](15, " Proceed to Payment ");
 
@@ -26107,67 +26263,381 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }
 
       if (rf & 2) {
-        var ctx_r500 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r505 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("formGroup", ctx_r500.paymentForm);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("formGroup", ctx_r505.paymentForm);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassProp"]("is-invalid", ctx_r500.paymentForm.get("bookingId") && ctx_r500.paymentForm.get("bookingId").invalid && ctx_r500.paymentForm.get("bookingId").touched);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵclassProp"]("is-invalid", ctx_r505.paymentForm.get("bookingId") && ctx_r505.paymentForm.get("bookingId").invalid && ctx_r505.paymentForm.get("bookingId").touched);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r500.paymentForm.get("bookingId") && ctx_r500.paymentForm.get("bookingId").touched && ctx_r500.paymentForm.get("bookingId").errors);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx_r505.paymentForm.get("bookingId") && ctx_r505.paymentForm.get("bookingId").touched && ctx_r505.paymentForm.get("bookingId").errors);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", !ctx_r500.paymentForm.valid);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("disabled", !ctx_r505.paymentForm.valid);
       }
     }
 
     function PaymentComponent_app_payment_widget_14_Template(rf, ctx) {
       if (rf & 1) {
-        var _r508 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+        var _r516 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "app-payment-widget", 36);
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "app-payment-widget", 22);
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("paymentComplete", function PaymentComponent_app_payment_widget_14_Template_app_payment_widget_paymentComplete_0_listener($event) {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r508);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r516);
 
-          var ctx_r507 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r515 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r507.handlePaymentComplete($event);
+          return ctx_r515.handlePaymentComplete($event);
         })("paymentCancel", function PaymentComponent_app_payment_widget_14_Template_app_payment_widget_paymentCancel_0_listener() {
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r508);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r516);
 
-          var ctx_r509 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+          var ctx_r517 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-          return ctx_r509.handlePaymentCancel();
+          return ctx_r517.handlePaymentCancel();
         });
 
         _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
 
       if (rf & 2) {
-        var ctx_r501 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+        var ctx_r506 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
 
-        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("bookingId", ctx_r501.bookingId.trim());
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("bookingId", ctx_r506.bookingId.trim());
+      }
+    }
+
+    function PaymentComponent_div_17_li_5_Template(rf, ctx) {
+      if (rf & 1) {
+        var _r521 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "li");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "div", 34);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentComponent_div_17_li_5_Template_div_click_1_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r521);
+
+          var policy_r519 = ctx.$implicit;
+
+          var ctx_r520 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"](2);
+
+          return ctx_r520.navigateToPolicy(policy_r519.Title);
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](2, "div", 35);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "strong");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](5);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](7);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](9);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](10, "div", 36);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+      }
+
+      if (rf & 2) {
+        var policy_r519 = ctx.$implicit;
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](policy_r519.Name);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate"](policy_r519.FormattedDescription);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](2);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtextInterpolate1"]("", policy_r519.PercentageToApply, "%");
+      }
+    }
+
+    function PaymentComponent_div_17_Template(rf, ctx) {
+      if (rf & 1) {
+        var _r523 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵgetCurrentView"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h3", 23);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "Cancellation Policy");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "div", 24);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](4, "ul", 25);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](5, PaymentComponent_div_17_li_5_Template, 11, 3, "li", 26);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "div", 27);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "div", 28);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](8, "div", 29);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentComponent_div_17_Template_div_click_8_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r523);
+
+          var ctx_r522 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+
+          return ctx_r522.navigateToPolicy("Terms");
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](9, "img", 30);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](10, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](11, "Terms & Conditions");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "div", 29);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentComponent_div_17_Template_div_click_12_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r523);
+
+          var ctx_r524 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+
+          return ctx_r524.navigateToPolicy("Privacy");
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](13, "img", 31);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](14, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](15, "Privacy Policy");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](16, "div", 32);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵlistener"]("click", function PaymentComponent_div_17_Template_div_click_16_listener() {
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵrestoreView"](_r523);
+
+          var ctx_r525 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+
+          return ctx_r525.navigateToPolicy("Cancellation");
+        });
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelement"](17, "img", 33);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](18, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](19, "Cancellation Refund Policy");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+      }
+
+      if (rf & 2) {
+        var ctx_r507 = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵnextContext"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](5);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngForOf", ctx_r507.cancellationPolicies);
+      }
+    }
+
+    function PaymentComponent_div_18_Template(rf, ctx) {
+      if (rf & 1) {
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div", 37);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "p");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "Loading cancellation policy...");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+      }
+    }
+
+    function PaymentComponent_div_19_Template(rf, ctx) {
+      if (rf & 1) {
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "div");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](1, "h3", 23);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](2, "Payment Method");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](3, "p", 38);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](4, "Select a payment method from the following");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](5, "ul", 39);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](6, "li", 40);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](7, "a", 41);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](8, " HyperPay ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](9, "div", 42);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](10, "h3", 23);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](11, "Payment Summary");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](12, "div", 23);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](13, "p", 43);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](14, " Secure payment processing powered by HyperPay. We accept MADA, VISA, and MASTER cards. ");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](15, "div", 44);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](16, "div", 45);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "h6", 46);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](18, "Security");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](19, "div", 47);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](20, "h6", 46);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](21, "Encrypted");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](22, "div", 48);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](23, "div", 45);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](24, "p", 49);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](25, "SSL Certificate");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](26, "div", 47);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](27, "p", 50);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](28, "Active");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "div", 51);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](30, "div", 45);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](31, "p", 49);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](32, "3D Secure");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](33, "div", 47);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](34, "p", 50);
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](35, "Enabled");
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+
+        _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
       }
     }
 
     var PaymentComponent =
     /*#__PURE__*/
     function () {
-      function PaymentComponent(route, router, paymentService, toastr) {
+      function PaymentComponent(route, router, paymentService, toastr, accService, tripService) {
         _classCallCheck(this, PaymentComponent);
 
         this.route = route;
         this.router = router;
         this.paymentService = paymentService;
         this.toastr = toastr;
+        this.accService = accService;
+        this.tripService = tripService;
         this.showPayment = false;
+        this.cancellationPolicies = [];
+        this.loadingCancellationPolicy = false;
       }
 
       return _createClass(PaymentComponent, [{
@@ -26186,6 +26656,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
             if (bookingIdParam.trim()) {
               this.showPayment = true;
+              this.loadCancellationPolicy(bookingIdParam);
             }
           }
         }
@@ -26207,6 +26678,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           }
 
           this.showPayment = true;
+          this.loadCancellationPolicy(this.bookingId.trim());
         }
       }, {
         key: "handlePaymentComplete",
@@ -26232,19 +26704,71 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
         value: function handlePaymentCancel() {
           this.showPayment = false;
         }
+      }, {
+        key: "loadCancellationPolicy",
+        value: function loadCancellationPolicy(bookingId) {
+          var _this65 = this;
+
+          this.loadingCancellationPolicy = true; // Get all bookings to find the one with matching bookingId
+
+          this.accService.GetUserBookings().subscribe(function (bookingsResponse) {
+            if (bookingsResponse.Status && bookingsResponse.Data) {
+              var bookings = bookingsResponse.Data;
+              var bookingIdNum = parseInt(bookingId, 10); // Find the booking with matching ID
+
+              var booking = bookings.find(function (b) {
+                return b.BId === bookingIdNum || b.BookingId === bookingIdNum;
+              });
+
+              if (booking && booking.TripId) {
+                // Load trip details to get cancellation policies
+                var tripIdAsBigInt = BigInt(booking.TripId);
+
+                _this65.tripService.GetAllTripDetailById(tripIdAsBigInt).subscribe(function (tripResponse) {
+                  if (tripResponse.Status && tripResponse.Data && tripResponse.Data.SingleTrip) {
+                    _this65.cancellationPolicies = tripResponse.Data.SingleTrip.CancellationOptions || [];
+                  }
+
+                  _this65.loadingCancellationPolicy = false;
+                }, function (error) {
+                  console.error('Error loading trip details:', error);
+                  _this65.loadingCancellationPolicy = false;
+                });
+              } else {
+                _this65.loadingCancellationPolicy = false;
+              }
+            } else {
+              _this65.loadingCancellationPolicy = false;
+            }
+          }, function (error) {
+            console.error('Error loading bookings:', error);
+            _this65.loadingCancellationPolicy = false;
+          });
+        }
+      }, {
+        key: "navigateToPolicy",
+        value: function navigateToPolicy(title) {
+          if (title === 'Terms') {
+            this.router.navigate(['/terms-of-service']);
+          } else if (title === 'Privacy') {
+            this.router.navigate(['/privacy-policy']);
+          } else if (title === 'Cancellation') {
+            this.router.navigate(['/cancellation-policy']);
+          }
+        }
       }]);
     }();
 
     PaymentComponent.ɵfac = function PaymentComponent_Factory(t) {
-      return new (t || PaymentComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](_angular_router__WEBPACK_IMPORTED_MODULE_2__["ActivatedRoute"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](_angular_router__WEBPACK_IMPORTED_MODULE_2__["Router"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](src_app_services_payment_service_payment_service__WEBPACK_IMPORTED_MODULE_3__["PaymentService"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](ngx_toastr__WEBPACK_IMPORTED_MODULE_4__["ToastrService"]));
+      return new (t || PaymentComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](_angular_router__WEBPACK_IMPORTED_MODULE_2__["ActivatedRoute"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](_angular_router__WEBPACK_IMPORTED_MODULE_2__["Router"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](src_app_services_payment_service_payment_service__WEBPACK_IMPORTED_MODULE_3__["PaymentService"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](ngx_toastr__WEBPACK_IMPORTED_MODULE_4__["ToastrService"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](src_app_services_acc_service_acc_service__WEBPACK_IMPORTED_MODULE_5__["AccService"]), _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdirectiveInject"](src_app_services_trip_service_trip_service__WEBPACK_IMPORTED_MODULE_6__["TripService"]));
     };
 
     PaymentComponent.ɵcmp = _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵdefineComponent"]({
       type: PaymentComponent,
       selectors: [["app-payment"]],
-      decls: 52,
-      vars: 2,
-      consts: [[1, "banner", 2, "background-image", "url('../../../assets/img/banner/payment-banner.png')"], [1, "hero-text-custom"], [1, "jero-checkout", "py-5"], [1, "container"], [1, "row"], [1, "col-md-7"], [1, "booking-section"], ["class", "personal-details", 4, "ngIf"], [3, "bookingId", "paymentComplete", "paymentCancel", 4, "ngIf"], [1, "col-md-5", "p-0"], [1, "payment-method"], [1, "mt-4", "px-2"], [1, "px-2"], ["role", "tablist", 1, "nav", "nav-pills", "px-2"], [1, "nav-item"], ["href", "#", "role", "tab", 1, "jero-btn", "jero-btn-primary-outlined", "active"], [1, "invoice-summary"], [2, "color", "#666", "font-size", "14px"], [1, "description-box", "d-flex", "justify-content-between", "mt-5", "px-2"], [1, "left-texts", "text-left"], [1, "description-text"], [1, "left-text"], [1, "passengers-box", "one", "d-flex", "justify-content-between", "px-2"], [2, "margin", "0", "color", "#333", "font-size", "14px"], [2, "margin", "0", "color", "#00A991", "font-size", "14px", "font-weight", "600"], [1, "passengers-box", "one", "d-flex", "justify-content-between", "mt-2", "px-2"], [1, "personal-details"], [1, "mt-4"], [3, "formGroup", "ngSubmit"], [1, "tripjero-floating", "w-75"], ["type", "text", "id", "bookingId", "formControlName", "bookingId", "placeholder", "Enter booking ID here", 1, "form-control", "custom-input-detail", 3, "keyup.enter"], ["for", "bookingId", 1, "float-label"], ["style", "color: red; font-size: 10px; margin-top: 5px;", 4, "ngIf"], ["type", "submit", 1, "jero-btn", "jero-btn-primary", 3, "disabled"], [2, "color", "red", "font-size", "10px", "margin-top", "5px"], [4, "ngIf"], [3, "bookingId", "paymentComplete", "paymentCancel"]],
+      decls: 20,
+      vars: 5,
+      consts: [[1, "banner", 2, "background-image", "url('../../../assets/img/banner/payment-banner.png')"], [1, "hero-text-custom"], [1, "jero-checkout", "py-5"], [1, "container"], [1, "row"], [1, "col-md-7"], [1, "booking-section"], ["class", "personal-details", 4, "ngIf"], [3, "bookingId", "paymentComplete", "paymentCancel", 4, "ngIf"], [1, "col-md-5", "p-0"], [1, "payment-method"], [4, "ngIf"], ["class", "px-2 mt-4", 4, "ngIf"], [1, "personal-details"], [1, "mt-4"], [3, "formGroup", "ngSubmit"], [1, "tripjero-floating", "w-75"], ["type", "text", "id", "bookingId", "formControlName", "bookingId", "placeholder", "Enter booking ID here", 1, "form-control", "custom-input-detail", 3, "keyup.enter"], ["for", "bookingId", 1, "float-label"], ["style", "color: red; font-size: 10px; margin-top: 5px;", 4, "ngIf"], ["type", "submit", 1, "jero-btn", "jero-btn-primary", 3, "disabled"], [2, "color", "red", "font-size", "10px", "margin-top", "5px"], [3, "bookingId", "paymentComplete", "paymentCancel"], [1, "mt-4", "px-2"], [1, "trip-detail-operator-card", "mb-0", "mt-3", 2, "background-color", "#f3f5ea", "margin-left", "8px", "margin-right", "8px"], [1, "cancelation-policy"], [4, "ngFor", "ngForOf"], [1, "trip-detail-operator-card", "mt-3", 2, "background-color", "#f3f5ea", "margin-left", "8px", "margin-right", "8px"], [1, "d-flex", "justify-content-between"], [1, "align-items-center", "justify-content-center", "d-flex", "flex-column", 2, "background-color", "#fff", "border", "1px solid #00a991", "border-radius", "10px", "width", "49%", "padding-top", "10px", "padding-bottom", "10px", "cursor", "pointer", 3, "click"], ["src", "../../../assets/img/revamp/terms.png"], ["src", "../../../assets/img/revamp/pp.png"], [1, "align-items-center", "justify-content-center", "d-flex", "flex-column", 2, "background-color", "#fff", "border", "1px solid #00a991", "border-radius", "10px", "margin-top", "20px", "padding-top", "10px", "padding-bottom", "10px", "cursor", "pointer", 3, "click"], ["src", "../../../assets/img/revamp/cancellation.png"], [2, "cursor", "pointer", "display", "block", "text-decoration", "none", "color", "inherit", 3, "click"], [1, "d-flex", "justify-content-between", "align-items-center"], [1, "divider", 2, "border-color", "grey"], [1, "px-2", "mt-4"], [1, "px-2"], ["role", "tablist", 1, "nav", "nav-pills", "px-2"], [1, "nav-item"], ["href", "#", "role", "tab", 1, "jero-btn", "jero-btn-primary-outlined", "active"], [1, "invoice-summary"], [2, "color", "#666", "font-size", "14px"], [1, "description-box", "d-flex", "justify-content-between", "mt-5", "px-2"], [1, "left-texts", "text-left"], [1, "description-text"], [1, "left-text"], [1, "passengers-box", "one", "d-flex", "justify-content-between", "px-2"], [2, "margin", "0", "color", "#333", "font-size", "14px"], [2, "margin", "0", "color", "#00A991", "font-size", "14px", "font-weight", "600"], [1, "passengers-box", "one", "d-flex", "justify-content-between", "mt-2", "px-2"]],
       template: function PaymentComponent_Template(rf, ctx) {
         if (rf & 1) {
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](0, "section", 0);
@@ -26295,123 +26819,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](16, "div", 10);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](17, "h3", 11);
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](17, PaymentComponent_div_17_Template, 20, 1, "div", 11);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](18, "Payment Method");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](18, PaymentComponent_div_18_Template, 3, 0, "div", 12);
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](19, "p", 12);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](20, "Select a payment method from the following");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](21, "ul", 13);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](22, "li", 14);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](23, "a", 15);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](24, " HyperPay ");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](25, "div", 16);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](26, "h3", 11);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](27, "Payment Summary");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](28, "div", 11);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](29, "p", 17);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](30, " Secure payment processing powered by HyperPay. We accept MADA, VISA, and MASTER cards. ");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](31, "div", 18);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](32, "div", 19);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](33, "h6", 20);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](34, "Security");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](35, "div", 21);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](36, "h6", 20);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](37, "Encrypted");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](38, "div", 22);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](39, "div", 19);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](40, "p", 23);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](41, "SSL Certificate");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](42, "div", 21);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](43, "p", 24);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](44, "Active");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](45, "div", 25);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](46, "div", 19);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](47, "p", 23);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](48, "3D Secure");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](49, "div", 21);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](50, "p", 24);
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](51, "Enabled");
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
-
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtemplate"](19, PaymentComponent_div_19_Template, 36, 0, "div", 11);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -26432,9 +26844,21 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.showPayment);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](3);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.showPayment && ctx.cancellationPolicies && ctx.cancellationPolicies.length > 0);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", ctx.showPayment && ctx.loadingCancellationPolicy);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵadvance"](1);
+
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵproperty"]("ngIf", !ctx.showPayment || !ctx.cancellationPolicies || ctx.cancellationPolicies.length === 0);
         }
       },
-      directives: [_angular_common__WEBPACK_IMPORTED_MODULE_5__["NgIf"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵangular_packages_forms_forms_y"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NgControlStatusGroup"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["FormGroupDirective"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["DefaultValueAccessor"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NgControlStatus"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["FormControlName"], src_app_trav_components_payment_payment_widget_payment_widget_component__WEBPACK_IMPORTED_MODULE_6__["PaymentWidgetComponent"]],
+      directives: [_angular_common__WEBPACK_IMPORTED_MODULE_7__["NgIf"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["ɵangular_packages_forms_forms_y"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NgControlStatusGroup"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["FormGroupDirective"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["DefaultValueAccessor"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["NgControlStatus"], _angular_forms__WEBPACK_IMPORTED_MODULE_1__["FormControlName"], src_app_trav_components_payment_payment_widget_payment_widget_component__WEBPACK_IMPORTED_MODULE_8__["PaymentWidgetComponent"], _angular_common__WEBPACK_IMPORTED_MODULE_7__["NgForOf"]],
       styles: ["section.banner[_ngcontent-%COMP%] {\r\n  background-size: cover;\r\n  background-position: center;\r\n  background-repeat: no-repeat;\r\n  width: 100%;\r\n  position: relative;\r\n  min-height: 300px;\r\n}\r\n\r\n\r\n\r\nsection.jero-checkout[_ngcontent-%COMP%] {\r\n  margin-top: 0;\r\n  padding-top: 40px;\r\n  min-height: calc(100vh - 300px);\r\n}\r\n\r\n\r\n\r\n@media (max-width: 768px) {\r\n  section.banner[_ngcontent-%COMP%] {\r\n    min-height: 250px;\r\n  }\r\n  \r\n  section.jero-checkout[_ngcontent-%COMP%] {\r\n    margin-top: 0;\r\n    padding-top: 20px;\r\n  }\r\n}\n/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInNyYy9hcHAvdHJhdl9jb21wb25lbnRzL3BheW1lbnQvcGF5bWVudC5jb21wb25lbnQuY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBLDREQUE0RDs7QUFFNUQsMkJBQTJCOztBQUMzQjtFQUNFLHNCQUFzQjtFQUN0QiwyQkFBMkI7RUFDM0IsNEJBQTRCO0VBQzVCLFdBQVc7RUFDWCxrQkFBa0I7RUFDbEIsaUJBQWlCO0FBQ25COztBQUVBLHNEQUFzRDs7QUFDdEQ7RUFDRSxhQUFhO0VBQ2IsaUJBQWlCO0VBQ2pCLCtCQUErQjtBQUNqQzs7QUFFQSxvQ0FBb0M7O0FBQ3BDO0VBQ0U7SUFDRSxpQkFBaUI7RUFDbkI7O0VBRUE7SUFDRSxhQUFhO0lBQ2IsaUJBQWlCO0VBQ25CO0FBQ0YiLCJmaWxlIjoic3JjL2FwcC90cmF2X2NvbXBvbmVudHMvcGF5bWVudC9wYXltZW50LmNvbXBvbmVudC5jc3MiLCJzb3VyY2VzQ29udGVudCI6WyIvKiBQYXltZW50IENvbXBvbmVudCBTdHlsZXMgLSB1c2luZyBleGlzdGluZyBwcm9qZWN0IHRoZW1lICovXHJcblxyXG4vKiBQYXltZW50IEJhbm5lciBTdHlsaW5nICovXHJcbnNlY3Rpb24uYmFubmVyIHtcclxuICBiYWNrZ3JvdW5kLXNpemU6IGNvdmVyO1xyXG4gIGJhY2tncm91bmQtcG9zaXRpb246IGNlbnRlcjtcclxuICBiYWNrZ3JvdW5kLXJlcGVhdDogbm8tcmVwZWF0O1xyXG4gIHdpZHRoOiAxMDAlO1xyXG4gIHBvc2l0aW9uOiByZWxhdGl2ZTtcclxuICBtaW4taGVpZ2h0OiAzMDBweDtcclxufVxyXG5cclxuLyogUGF5bWVudCBQYWdlIFN0eWxpbmcgLSBBZGQgc2VwYXJhdGlvbiBmcm9tIGhlYWRlciAqL1xyXG5zZWN0aW9uLmplcm8tY2hlY2tvdXQge1xyXG4gIG1hcmdpbi10b3A6IDA7XHJcbiAgcGFkZGluZy10b3A6IDQwcHg7XHJcbiAgbWluLWhlaWdodDogY2FsYygxMDB2aCAtIDMwMHB4KTtcclxufVxyXG5cclxuLyogRW5zdXJlIHByb3BlciBzcGFjaW5nIG9uIG1vYmlsZSAqL1xyXG5AbWVkaWEgKG1heC13aWR0aDogNzY4cHgpIHtcclxuICBzZWN0aW9uLmJhbm5lciB7XHJcbiAgICBtaW4taGVpZ2h0OiAyNTBweDtcclxuICB9XHJcbiAgXHJcbiAgc2VjdGlvbi5qZXJvLWNoZWNrb3V0IHtcclxuICAgIG1hcmdpbi10b3A6IDA7XHJcbiAgICBwYWRkaW5nLXRvcDogMjBweDtcclxuICB9XHJcbn1cclxuXHJcbiJdfQ== */"]
     });
     /*@__PURE__*/
@@ -26456,6 +26880,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           type: src_app_services_payment_service_payment_service__WEBPACK_IMPORTED_MODULE_3__["PaymentService"]
         }, {
           type: ngx_toastr__WEBPACK_IMPORTED_MODULE_4__["ToastrService"]
+        }, {
+          type: src_app_services_acc_service_acc_service__WEBPACK_IMPORTED_MODULE_5__["AccService"]
+        }, {
+          type: src_app_services_trip_service_trip_service__WEBPACK_IMPORTED_MODULE_6__["TripService"]
         }];
       }, null);
     })();
@@ -28423,7 +28851,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "ngOnInit",
         value: function ngOnInit() {
-          var _this64 = this;
+          var _this66 = this;
 
           this.customTripForm = this.fb.group({
             Title: ['', _angular_forms__WEBPACK_IMPORTED_MODULE_1__["Validators"].required],
@@ -28457,9 +28885,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           });
           this.getCountries();
           this.getOperators();
-          this.loadCurrentUser();
+          this.loadCurrentUser(); // Check for prefilled data from navigation state (check after a short delay to ensure state is available)
+
+          setTimeout(function () {
+            _this66.checkForPrefillData();
+          }, 100);
           this.customTripForm.get('IsBroadCast').valueChanges.subscribe(function (isBroadCast) {
-            var operatorIdControl = _this64.customTripForm.get('OperatorId');
+            var operatorIdControl = _this66.customTripForm.get('OperatorId');
 
             if (isBroadCast) {
               operatorIdControl.setValue(null);
@@ -28480,9 +28912,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
                 var timeDiff = end.getTime() - start.getTime();
                 var dayDiff = Math.round(timeDiff / (1000 * 3600 * 24));
 
-                _this64.customTripForm.get('Duration').setValue(dayDiff + 1);
+                _this66.customTripForm.get('Duration').setValue(dayDiff + 1);
               } else {
-                _this64.customTripForm.get('Duration').setValue(1);
+                _this66.customTripForm.get('Duration').setValue(1);
               }
             }
           });
@@ -28494,11 +28926,92 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           console.log(userProfile);
 
           if (userProfile) {
-            this.currentUser = JSON.parse(userProfile);
-            this.customTripForm.patchValue({
-              Name: this.currentUser.Name,
-              Email: this.currentUser.Email,
-              Phone: this.currentUser.ContactNumber
+            this.currentUser = JSON.parse(userProfile); // Only prefill if form doesn't already have values (to avoid overwriting prefilled data)
+
+            if (!this.customTripForm.get('Name').value) {
+              this.customTripForm.patchValue({
+                Name: this.currentUser.Name,
+                Email: this.currentUser.Email,
+                Phone: this.currentUser.ContactNumber
+              });
+            }
+          }
+        }
+      }, {
+        key: "checkForPrefillData",
+        value: function checkForPrefillData() {
+          var _this67 = this;
+
+          // Check history state (works for programmatic navigation)
+          var state = window.history.state;
+          var prefillData = state && state.prefillData ? state.prefillData : null;
+
+          if (prefillData) {
+            // Wait for countries to load before prefilling
+            this.utilitiesService.GetCountry().subscribe(function (countriesRes) {
+              if (countriesRes.Status) {
+                _this67.countries = countriesRes.Data; // Load cities for from and to countries using forkJoin
+
+                var cityObservables = [];
+
+                if (prefillData.FromCountry) {
+                  cityObservables.push(_this67.utilitiesService.GetVisitPlacesByCountry(prefillData.FromCountry).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["catchError"])(function () {
+                    return Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["of"])({
+                      Status: true,
+                      Data: []
+                    });
+                  })));
+                } else {
+                  cityObservables.push(Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["of"])({
+                    Status: true,
+                    Data: []
+                  }));
+                }
+
+                if (prefillData.ToCountry) {
+                  cityObservables.push(_this67.utilitiesService.GetVisitPlacesByCountry(prefillData.ToCountry).pipe(Object(rxjs_operators__WEBPACK_IMPORTED_MODULE_3__["catchError"])(function () {
+                    return Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["of"])({
+                      Status: true,
+                      Data: []
+                    });
+                  })));
+                } else {
+                  cityObservables.push(Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["of"])({
+                    Status: true,
+                    Data: []
+                  }));
+                }
+
+                Object(rxjs__WEBPACK_IMPORTED_MODULE_2__["forkJoin"])(cityObservables).subscribe(function (_ref9) {
+                  var _ref10 = _slicedToArray(_ref9, 2),
+                      fromPlaces = _ref10[0],
+                      toPlaces = _ref10[1];
+
+                  if (fromPlaces && fromPlaces.Status) {
+                    _this67.fromCities = fromPlaces.Data;
+                  }
+
+                  if (toPlaces && toPlaces.Status) {
+                    _this67.toCities = toPlaces.Data;
+                  } // Now prefill the form
+
+
+                  _this67.customTripForm.patchValue(prefillData); // Calculate duration if dates are present
+
+
+                  if (prefillData.StartDate && prefillData.EndDate) {
+                    var start = new Date(prefillData.StartDate);
+                    var end = new Date(prefillData.EndDate);
+
+                    if (end >= start) {
+                      var timeDiff = end.getTime() - start.getTime();
+                      var dayDiff = Math.round(timeDiff / (1000 * 3600 * 24));
+
+                      _this67.customTripForm.get('Duration').setValue(dayDiff + 1);
+                    }
+                  }
+                });
+              }
             });
           }
         }
@@ -28519,14 +29032,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getCountries",
         value: function getCountries() {
-          var _this65 = this;
+          var _this68 = this;
 
           this.utilitiesService.GetCountry().subscribe(function (res) {
             if (res.Status) {
-              _this65.countries = res.Data;
+              _this68.countries = res.Data;
             }
           }, function (error) {
-            _this65.toastr.error('Failed to load countries.', 'Error');
+            _this68.toastr.error('Failed to load countries.', 'Error');
 
             console.error('Error fetching countries:', error);
           });
@@ -28534,36 +29047,36 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getOperators",
         value: function getOperators() {
-          var _this66 = this;
+          var _this69 = this;
 
           this.tripService.getAllOperators().subscribe(function (res) {
             if (res.Status && res.Data) {
-              _this66.operators = res.Data.filter(function (operator) {
+              _this69.operators = res.Data.filter(function (operator) {
                 return operator.BasicInfo && operator.BasicInfo.IsActive && !operator.BasicInfo.IsDeleted;
               }).map(function (operator) {
                 return operator.BasicInfo;
               });
 
-              if (_this66.operators.length === 0) {
-                var broadcastControl = _this66.customTripForm.get('IsBroadCast');
+              if (_this69.operators.length === 0) {
+                var broadcastControl = _this69.customTripForm.get('IsBroadCast');
 
                 broadcastControl.setValue(true);
                 broadcastControl.disable();
               }
             } else {
               // If there's an issue with the response, default to broadcasting
-              var _broadcastControl = _this66.customTripForm.get('IsBroadCast');
+              var _broadcastControl = _this69.customTripForm.get('IsBroadCast');
 
               _broadcastControl.setValue(true);
 
               _broadcastControl.disable();
             }
           }, function (error) {
-            _this66.toastr.error('Failed to load operators. Request will be broadcasted.', 'Error');
+            _this69.toastr.error('Failed to load operators. Request will be broadcasted.', 'Error');
 
             console.error('Error fetching operators:', error);
 
-            var broadcastControl = _this66.customTripForm.get('IsBroadCast');
+            var broadcastControl = _this69.customTripForm.get('IsBroadCast');
 
             broadcastControl.setValue(true);
             broadcastControl.disable();
@@ -28572,18 +29085,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getCities",
         value: function getCities(countryId, type) {
-          var _this67 = this;
+          var _this70 = this;
 
           this.utilitiesService.GetVisitPlacesByCountry(countryId).subscribe(function (res) {
             if (res.Status) {
               if (type === 'from') {
-                _this67.fromCities = res.Data;
+                _this70.fromCities = res.Data;
               } else {
-                _this67.toCities = res.Data;
+                _this70.toCities = res.Data;
               }
             }
           }, function (error) {
-            _this67.toastr.error('Failed to load cities.', 'Error');
+            _this70.toastr.error('Failed to load cities.', 'Error');
 
             console.error('Error fetching cities:', error);
           });
@@ -28623,7 +29136,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "onSubmit",
         value: function onSubmit() {
-          var _this68 = this;
+          var _this71 = this;
 
           var _a;
 
@@ -28635,11 +29148,6 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             } // Validation errors are now shown inline.
 
 
-            return;
-          }
-
-          if (this.selectedFiles.length === 0) {
-            this.toastr.error('At least one attachment is required.', 'Validation Error');
             return;
           }
 
@@ -28664,19 +29172,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           this.customTripService.createCustomTrip(formData).subscribe({
             next: function next(res) {
               if (res.Status) {
-                _this68.toastr.success(res.Message, 'Success');
+                _this71.toastr.success(res.Message, 'Success');
 
-                _this68.customTripForm.reset();
+                _this71.customTripForm.reset();
 
-                _this68.selectedFiles = [];
+                _this71.selectedFiles = [];
 
-                _this68.router.navigate(['/acc/my-custom-trips']);
+                _this71.router.navigate(['/acc/my-custom-trips']);
               } else {
-                _this68.toastr.error(res.Message || 'Failed to create trip request.', 'Error');
+                _this71.toastr.error(res.Message || 'Failed to create trip request.', 'Error');
               }
             },
             error: function error(err) {
-              _this68.toastr.error('An error occurred while submitting your request.', 'Error');
+              _this71.toastr.error('An error occurred while submitting your request.', 'Error');
 
               console.error(err);
             }
@@ -29267,7 +29775,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementStart"](182, "label");
 
-          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](183, "Attachments");
+          _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵtext"](183, "Attachments (Optional)");
 
           _angular_core__WEBPACK_IMPORTED_MODULE_0__["ɵɵelementEnd"]();
 
@@ -29766,7 +30274,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "Reset",
         value: function Reset() {
-          var _this69 = this;
+          var _this72 = this;
 
           // debugger;
           this.submitted = true;
@@ -29785,13 +30293,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             this.authService.resetPass(this.userModel).subscribe(function (data) {
               if (data.Status) {
                 // debugger
-                _this69.submitted = false;
+                _this72.submitted = false;
 
-                _this69.toastr.success(data.Message, "Success");
+                _this72.toastr.success(data.Message, "Success");
 
-                _this69.router.navigate(['/login']);
+                _this72.router.navigate(['/login']);
               } else {
-                _this69.toastr.error(data.Message, "Sorry");
+                _this72.toastr.error(data.Message, "Sorry");
               }
             });
           }
@@ -30232,26 +30740,26 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllOperators",
         value: function getAllOperators() {
-          var _this70 = this;
+          var _this73 = this;
 
           this.tripSerivce.getAllOperatorsreviews().subscribe(function (data) {
             if (data.Status) {
-              _this70.operators = data.Data;
-              console.log(_this70.operators);
+              _this73.operators = data.Data;
+              console.log(_this73.operators);
               var trips = [];
 
-              _this70.operators.forEach(function (operator, operatorIndex) {
+              _this73.operators.forEach(function (operator, operatorIndex) {
                 if (operator.ScheduleTrips) {
                   operator.ScheduleTrips.forEach(function (trip, tripIndex) {
-                    trip.tripPrices.CurrentAmount = _this70.UtilService.currencyConverter(_this70.globals.CURRENCY, trip.tripPrices.CurrentAmount);
+                    trip.tripPrices.CurrentAmount = _this73.UtilService.currencyConverter(_this73.globals.CURRENCY, trip.tripPrices.CurrentAmount);
                     trips.push(trip); // Collecting trips instead of assigning by index
                   }); // Assuming ScheduleTrips is to be replaced with the updated trips
 
-                  _this70.operators[operatorIndex].ScheduleTrips = trips;
+                  _this73.operators[operatorIndex].ScheduleTrips = trips;
                 }
               });
 
-              _this70.constantOperators = _this70.operators;
+              _this73.constantOperators = _this73.operators;
             } else {
               console.error('Data status is false', data);
             }
@@ -30804,7 +31312,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "SignUp",
         value: function SignUp() {
-          var _this71 = this;
+          var _this74 = this;
 
           debugger;
           this.submitted = true;
@@ -30823,13 +31331,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             this.authService.register(this.userModel).subscribe(function (data) {
               if (data.Status) {
                 // debugger
-                _this71.submitted = false;
+                _this74.submitted = false;
 
-                _this71.toastr.success(data.Message, "Success");
+                _this74.toastr.success(data.Message, "Success");
 
-                _this71.router.navigate(['/login']);
+                _this74.router.navigate(['/login']);
               } else {
-                _this71.toastr.error(data.Message, "Sorry");
+                _this74.toastr.error(data.Message, "Sorry");
               }
             });
           }
@@ -30837,10 +31345,10 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "signInWithFB",
         value: function signInWithFB() {
-          var _this72 = this;
+          var _this75 = this;
 
           this.auth.signIn(angularx_social_login__WEBPACK_IMPORTED_MODULE_3__["FacebookLoginProvider"].PROVIDER_ID).then(function (data) {
-            _this72.authService.SocialLogin({
+            _this75.authService.SocialLogin({
               provider: 'fb',
               role_id: 4,
               token: data.authToken
@@ -30848,9 +31356,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               if (data.Status) {
                 localStorage.setItem('token', data.Data.access_token);
 
-                _this72.authService.getProfile('/');
+                _this75.authService.getProfile('/');
               } else {
-                _this72.toas.error("Something went wrong please try again..");
+                _this75.toas.error("Something went wrong please try again..");
               }
             });
           })["catch"](function (err) {});
@@ -30858,12 +31366,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "signInWithGoogle",
         value: function signInWithGoogle() {
-          var _this73 = this;
+          var _this76 = this;
 
           this.auth.signIn(angularx_social_login__WEBPACK_IMPORTED_MODULE_3__["GoogleLoginProvider"].PROVIDER_ID).then(function (data) {
             debugger;
 
-            _this73.authService.SocialLogin({
+            _this76.authService.SocialLogin({
               provider: 'google',
               role_id: 4,
               token: data.idToken
@@ -30873,9 +31381,9 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               if (data.Status) {
                 localStorage.setItem('token', data.Data.access_token);
 
-                _this73.authService.getProfile('/');
+                _this76.authService.getProfile('/');
               } else {
-                _this73.toas.error("Something went wrong please try again..");
+                _this76.toas.error("Something went wrong please try again..");
               }
             });
           })["catch"](function (err) {
@@ -34038,7 +34546,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "validateAllFormFields",
         value: function validateAllFormFields(formGroup) {
-          var _this74 = this;
+          var _this77 = this;
 
           Object.keys(formGroup.controls).forEach(function (key) {
             var control = formGroup.get(key); // Mark all controls as touched to show validation errors (except optional PromoCode)
@@ -34048,7 +34556,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               control.markAsDirty(); // If it's a nested FormGroup, recursively validate
 
               if (control instanceof _angular_forms__WEBPACK_IMPORTED_MODULE_3__["FormGroup"]) {
-                _this74.validateAllFormFields(control);
+                _this77.validateAllFormFields(control);
               }
             }
           });
@@ -34111,7 +34619,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "onSubmit",
         value: function onSubmit(event) {
-          var _this75 = this;
+          var _this78 = this;
 
           if (event) {
             event.preventDefault();
@@ -34161,49 +34669,49 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             this.tripService.BookTrip(data).subscribe(function (response) {
               // console.log( response )
               if (response.Status) {
-                _this75.bookingRfNo = response.Data.BookingId; // Redirect to payment page with booking ID
+                _this78.bookingRfNo = response.Data.BookingId; // Redirect to payment page with booking ID
 
-                _this75.router.navigate(['/payment'], {
+                _this78.router.navigate(['/payment'], {
                   queryParams: {
                     bookingId: response.Data.BookingId
                   }
                 });
               } else {
-                _this75.toastr.error(response.Message, 'Sorry!');
+                _this78.toastr.error(response.Message, 'Sorry!');
               }
             }, function (error) {
               console.log(error);
 
-              _this75.toastr.error('Failed to create booking. Please try again.', 'Error');
+              _this78.toastr.error('Failed to create booking. Please try again.', 'Error');
             });
           }
         }
       }, {
         key: "loadDetailsTrip",
         value: function loadDetailsTrip() {
-          var _this76 = this;
+          var _this79 = this;
 
           this.tripService.GetAllTripDetailById(this.tripId).subscribe(function (data) {
             if (data.Status) {
-              _this76.baseTripDetails = data.Data;
-              _this76.tripDetail = _this76.baseTripDetails.SingleTrip;
-              _this76.Facilities = JSON.parse(_this76.tripDetail.Faclities.Facalities);
-              _this76.itenaryPlan = _this76.tripDetail.IternaryPlan;
-              _this76.tripDetail.tripPrices.DisplayAmount = _this76.tripDetail.tripPrices.ActualAmount;
-              _this76.tripDetail.tripPrices.CurrentAmount = _this76.UtilService.currencyConverter(_this76.globals.CURRENCY, _this76.tripDetail.tripPrices.CurrentAmount);
-              _this76.tripDetail.tripPrices.CurrentAmount; //= this.shortNumber.transform(this.tripDetail.tripPrices.CurrentAmount)
+              _this79.baseTripDetails = data.Data;
+              _this79.tripDetail = _this79.baseTripDetails.SingleTrip;
+              _this79.Facilities = JSON.parse(_this79.tripDetail.Faclities.Facalities);
+              _this79.itenaryPlan = _this79.tripDetail.IternaryPlan;
+              _this79.tripDetail.tripPrices.DisplayAmount = _this79.tripDetail.tripPrices.ActualAmount;
+              _this79.tripDetail.tripPrices.CurrentAmount = _this79.UtilService.currencyConverter(_this79.globals.CURRENCY, _this79.tripDetail.tripPrices.CurrentAmount);
+              _this79.tripDetail.tripPrices.CurrentAmount; //= this.shortNumber.transform(this.tripDetail.tripPrices.CurrentAmount)
 
-              _this76.calculateTotal();
+              _this79.calculateTotal();
 
-              _this76.getOperator(_this76.tripDetail.TripBasicInfo.UId); // Set trip feature image: use TripImages[0] if available, else FeaturesImage, else default
+              _this79.getOperator(_this79.tripDetail.TripBasicInfo.UId); // Set trip feature image: use TripImages[0] if available, else FeaturesImage, else default
 
 
-              if (_this76.tripDetail.TripImages && _this76.tripDetail.TripImages.length > 0 && _this76.tripDetail.TripImages[0].ImageUrl) {
-                _this76.tripFeatureImage = _this76.baseUrl + _this76.tripDetail.TripImages[0].ImageUrl;
-              } else if (_this76.tripDetail.TripBasicInfo.FeaturesImage) {
-                _this76.tripFeatureImage = _this76.baseUrl + _this76.tripDetail.TripBasicInfo.FeaturesImage;
+              if (_this79.tripDetail.TripImages && _this79.tripDetail.TripImages.length > 0 && _this79.tripDetail.TripImages[0].ImageUrl) {
+                _this79.tripFeatureImage = _this79.baseUrl + _this79.tripDetail.TripImages[0].ImageUrl;
+              } else if (_this79.tripDetail.TripBasicInfo.FeaturesImage) {
+                _this79.tripFeatureImage = _this79.baseUrl + _this79.tripDetail.TripBasicInfo.FeaturesImage;
               } else {
-                _this76.tripFeatureImage = _this76.defaultTripImage;
+                _this79.tripFeatureImage = _this79.defaultTripImage;
               }
             }
           });
@@ -34248,20 +34756,20 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "verifyPromo",
         value: function verifyPromo() {
-          var _this77 = this;
+          var _this80 = this;
 
           console.log(this.PromoCode);
           this.tripService.ValidatePromo(this.PromoCode, this.tripId).subscribe(function (data) {
             // console.log( data )
             if (data.Status) {
-              _this77.Is_Promo = true;
-              _this77.discountPercent = data.Data.DiscountPercentage;
+              _this80.Is_Promo = true;
+              _this80.discountPercent = data.Data.DiscountPercentage;
 
-              _this77.toastr.success("Promo applied", 'Success!');
+              _this80.toastr.success("Promo applied", 'Success!');
 
-              _this77.calculateTotal();
+              _this80.calculateTotal();
             } else {
-              _this77.toastr.error(data.Message, 'Sorry!');
+              _this80.toastr.error(data.Message, 'Sorry!');
             }
           }, function (error) {});
         }
@@ -34294,13 +34802,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getOperator",
         value: function getOperator(id) {
-          var _this78 = this;
+          var _this81 = this;
 
           this.tripService.getTripOperatorByOperatortId(id).subscribe(function (data) {
             if (data.Status) {
-              _this78.Operator = data.Data;
-              _this78.operatorImage = _this78.Operator.ProfileImage ? _this78.baseUrl + _this78.Operator.ProfileImage : _this78.defaultOperatorImage;
-              _this78.Operator.AvgReviews = parseInt(_this78.Operator.AvgReviews.toFixed(0));
+              _this81.Operator = data.Data;
+              _this81.operatorImage = _this81.Operator.ProfileImage ? _this81.baseUrl + _this81.Operator.ProfileImage : _this81.defaultOperatorImage;
+              _this81.Operator.AvgReviews = parseInt(_this81.Operator.AvgReviews.toFixed(0));
             }
           });
         }
@@ -35605,11 +36113,11 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "loadCancellationPolicies",
         value: function loadCancellationPolicies() {
-          var _this79 = this;
+          var _this82 = this;
 
           this.utilitiesService.GetCancellationOptions().subscribe(function (data) {
             if (data.Status) {
-              _this79.cancellationPolicies = data.Data;
+              _this82.cancellationPolicies = data.Data;
             }
           });
         }
@@ -35631,75 +36139,75 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "loadDetailsTrip",
         value: function loadDetailsTrip() {
-          var _this80 = this;
+          var _this83 = this;
 
           var tripIdAsBigInt = BigInt(this.tripId); // Convert string to bigint
 
           this.tripService.GetAllTripDetailById(tripIdAsBigInt).subscribe(function (data) {
             if (data.Status === true) {
-              _this80.baseTripDetails = data.Data;
-              _this80.tripDetail = _this80.baseTripDetails.SingleTrip;
-              _this80.Facilities = JSON.parse(_this80.tripDetail.Faclities.Facalities);
-              _this80.itenaryPlan = _this80.tripDetail.IternaryPlan;
-              _this80.tripDetail.tripPrices.DisplayAmount = _this80.tripDetail.tripPrices.ActualAmount;
-              _this80.tripDetail.tripPrices.CurrentAmount = _this80.utilService.currencyConverter(_this80.globals.CURRENCY, _this80.tripDetail.tripPrices.CurrentAmount);
-              _this80.tripDetail.tripPrices.CurrentAmount = _this80.shortNumber.transform(_this80.tripDetail.tripPrices.CurrentAmount); // Set trip feature image
+              _this83.baseTripDetails = data.Data;
+              _this83.tripDetail = _this83.baseTripDetails.SingleTrip;
+              _this83.Facilities = JSON.parse(_this83.tripDetail.Faclities.Facalities);
+              _this83.itenaryPlan = _this83.tripDetail.IternaryPlan;
+              _this83.tripDetail.tripPrices.DisplayAmount = _this83.tripDetail.tripPrices.ActualAmount;
+              _this83.tripDetail.tripPrices.CurrentAmount = _this83.utilService.currencyConverter(_this83.globals.CURRENCY, _this83.tripDetail.tripPrices.CurrentAmount);
+              _this83.tripDetail.tripPrices.CurrentAmount = _this83.shortNumber.transform(_this83.tripDetail.tripPrices.CurrentAmount); // Set trip feature image
               // Set trip feature image: use TripImages[0] if available, else FeaturesImage, else default
 
-              if (_this80.tripDetail.TripImages && _this80.tripDetail.TripImages.length > 0 && _this80.tripDetail.TripImages[0].ImageUrl) {
+              if (_this83.tripDetail.TripImages && _this83.tripDetail.TripImages.length > 0 && _this83.tripDetail.TripImages[0].ImageUrl) {
                 console.log("In ifffff");
-                _this80.tripFeatureImage = _this80.baseUrl + _this80.tripDetail.TripImages[0].ImageUrl;
-              } else if (_this80.tripDetail.TripBasicInfo.FeaturesImage) {
-                _this80.tripFeatureImage = _this80.baseUrl + _this80.tripDetail.TripBasicInfo.FeaturesImage;
+                _this83.tripFeatureImage = _this83.baseUrl + _this83.tripDetail.TripImages[0].ImageUrl;
+              } else if (_this83.tripDetail.TripBasicInfo.FeaturesImage) {
+                _this83.tripFeatureImage = _this83.baseUrl + _this83.tripDetail.TripBasicInfo.FeaturesImage;
               } else {
-                _this80.tripFeatureImage = _this80.defaultTripImage;
+                _this83.tripFeatureImage = _this83.defaultTripImage;
               }
 
-              console.log(_this80.tripFeatureImage);
+              console.log(_this83.tripFeatureImage);
 
-              _this80.getOperator(_this80.tripDetail.TripBasicInfo.UId);
+              _this83.getOperator(_this83.tripDetail.TripBasicInfo.UId);
 
-              _this80.getTripFacilitiesHTML(); // this.loadCancellationPolicies();
+              _this83.getTripFacilitiesHTML(); // this.loadCancellationPolicies();
 
 
-              console.log("1", _this80.tripDetail.CancellationOptions);
-              _this80.cancellationPolicies = _this80.tripDetail.CancellationOptions;
-              console.log("2", _this80.cancellationPolicies);
-              var url = src_environments_environment__WEBPACK_IMPORTED_MODULE_3__["environment"].shareTripBasePath + _this80.tripDetail.TripBasicInfo.Id;
-              _this80.shareFB = "https://www.facebook.com/dialog/feed?app_id=962780807415498&redirect_uri=".concat(url, "&link=").concat(url);
-              _this80.shareTwitter = "https://twitter.com/intent/tweet?url=".concat(url);
-              _this80.shareLinkedIn = "https://www.linkedin.com/sharing/share-offsite/?url=".concat(url);
+              console.log("1", _this83.tripDetail.CancellationOptions);
+              _this83.cancellationPolicies = _this83.tripDetail.CancellationOptions;
+              console.log("2", _this83.cancellationPolicies);
+              var url = src_environments_environment__WEBPACK_IMPORTED_MODULE_3__["environment"].shareTripBasePath + _this83.tripDetail.TripBasicInfo.Id;
+              _this83.shareFB = "https://www.facebook.com/dialog/feed?app_id=962780807415498&redirect_uri=".concat(url, "&link=").concat(url);
+              _this83.shareTwitter = "https://twitter.com/intent/tweet?url=".concat(url);
+              _this83.shareLinkedIn = "https://www.linkedin.com/sharing/share-offsite/?url=".concat(url);
             }
           });
         }
       }, {
         key: "getOperator",
         value: function getOperator(id) {
-          var _this81 = this;
+          var _this84 = this;
 
           this.tripService.getTripOperatorByOperatortId(id).subscribe(function (data) {
             if (data.Status) {
-              _this81.Operator = data.Data;
-              _this81.operatorImage = _this81.Operator.ProfileImage ? _this81.baseUrl + _this81.Operator.ProfileImage : _this81.defaultOperatorImage;
-              _this81.Operator.AvgReviews = parseInt(_this81.Operator.AvgReviews.toFixed(0));
+              _this84.Operator = data.Data;
+              _this84.operatorImage = _this84.Operator.ProfileImage ? _this84.baseUrl + _this84.Operator.ProfileImage : _this84.defaultOperatorImage;
+              _this84.Operator.AvgReviews = parseInt(_this84.Operator.AvgReviews.toFixed(0));
             }
           });
         }
       }, {
         key: "getTripFacilitiesHTML",
         value: function getTripFacilitiesHTML() {
-          var _this82 = this;
+          var _this85 = this;
 
           var facilities = JSON.parse(this.tripDetail.Faclities.Facalities);
           var html = "";
           facilities.forEach(function (facility, key) {
             var mt = key > 0 ? "mt-3" : "";
-            html += "<div class=\"d-flex ".concat(mt, "\">\n        <img src=\"").concat(_this82.imageSrc, "/facilities_icons/").concat(facility.icon_string, ".png\" alt=\"").concat(facility.title, "\">\n        <span class=\"mt-2 ml-3 facilities-no-avail\">").concat(facility.title, "</span>");
+            html += "<div class=\"d-flex ".concat(mt, "\">\n        <img src=\"").concat(_this85.imageSrc, "/facilities_icons/").concat(facility.icon_string, ".png\" alt=\"").concat(facility.title, "\">\n        <span class=\"mt-2 ml-3 facilities-no-avail\">").concat(facility.title, "</span>");
 
             if (facility.havesub) {
               facility.child.forEach(function (child) {
                 var color = child.flag ? "text-info" : "";
-                html += "<div class=\"m-0\">\n            <div class=\"facilities-overview\">\n              <div class=\"Other-Facilities\">\n                <img class=\"".concat(color, "\" src=\"").concat(_this82.imageSrc, "/facilities_icons/").concat(child.icon_string, ".png\" alt=\"").concat(child.title, "\">\n                <p class=\"").concat(color, "\">").concat(child.title, "</p>");
+                html += "<div class=\"m-0\">\n            <div class=\"facilities-overview\">\n              <div class=\"Other-Facilities\">\n                <img class=\"".concat(color, "\" src=\"").concat(_this85.imageSrc, "/facilities_icons/").concat(child.icon_string, ".png\" alt=\"").concat(child.title, "\">\n                <p class=\"").concat(color, "\">").concat(child.title, "</p>");
 
                 if (child.havesub) {
                   child.child.forEach(function (nested) {
@@ -35720,18 +36228,18 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getTripComments",
         value: function getTripComments() {
-          var _this83 = this;
+          var _this86 = this;
 
           this.tripService.getTripComments(this.tripId).subscribe(function (data) {
-            if (data.Status === true) _this83.comments = data.Data;
+            if (data.Status === true) _this86.comments = data.Data;
           }, function (error) {
-            _this83.toastr.error("Failed to load comments", "Error");
+            _this86.toastr.error("Failed to load comments", "Error");
           });
         }
       }, {
         key: "addComment",
         value: function addComment() {
-          var _this84 = this;
+          var _this87 = this;
 
           if (this.aFormGroup.valid && this.aFormGroup.get("comment_text").value) {
             this.showFormError = false;
@@ -35740,14 +36248,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
               TId: this.tripId
             }).subscribe(function (data) {
               if (data.Status) {
-                _this84.toastr.success(data.Message, "Success");
+                _this87.toastr.success(data.Message, "Success");
 
-                _this84.aFormGroup.get("comment_text").setValue("");
+                _this87.aFormGroup.get("comment_text").setValue("");
 
-                _this84.getTripComments();
+                _this87.getTripComments();
               }
             }, function (error) {
-              _this84.toastr.error("Failed to add comment", "Error");
+              _this87.toastr.error("Failed to add comment", "Error");
             });
           } else {
             this.showFormError = true;
@@ -37537,7 +38045,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     /*#__PURE__*/
     function () {
       function TripToursComponent(tripSerivce, UtilService, globals, accService, toastr) {
-        var _this85 = this;
+        var _this88 = this;
 
         _classCallCheck(this, TripToursComponent);
 
@@ -37567,7 +38075,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
           floor: 10,
           ceil: 100000,
           translate: function translate(value) {
-            return _this85.globals.CURRENCY + value;
+            return _this88.globals.CURRENCY + value;
           }
         };
         this.TripList = [];
@@ -37611,23 +38119,23 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this86 = this;
+          var _this89 = this;
 
           this.tripSerivce.GetLandingTrips(this.currentPage).subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                if (_this86.TripList && _this86.TripList.length > 0) {
-                  _this86.TripList.push.apply(_this86.TripList, data.Data);
+                if (_this89.TripList && _this89.TripList.length > 0) {
+                  _this89.TripList.push.apply(_this89.TripList, data.Data);
 
-                  _this86.TripListConstant.push.apply(_this86.TripListConstant, data.Data);
+                  _this89.TripListConstant.push.apply(_this89.TripListConstant, data.Data);
                 } else {
-                  _this86.TripList = _this86.TripListConstant = data.Data;
+                  _this89.TripList = _this89.TripListConstant = data.Data;
                 }
 
-                _this86.currentPage = data.PageNo;
+                _this89.currentPage = data.PageNo;
 
-                _this86.TripList.map(function (trip) {
-                  trip.TripBasicInfo.Amount = _this86.UtilService.currencyConverter(_this86.globals.CURRENCY, trip.TripBasicInfo.Amount);
+                _this89.TripList.map(function (trip) {
+                  trip.TripBasicInfo.Amount = _this89.UtilService.currencyConverter(_this89.globals.CURRENCY, trip.TripBasicInfo.Amount);
                 }); // console.log(data.Data);
 
               }
@@ -37637,12 +38145,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllVisitPlace",
         value: function getAllVisitPlace() {
-          var _this87 = this;
+          var _this90 = this;
 
           this.tripSerivce.GetVisitPlaces().subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                _this87.PlaceList = data.Data; // console.log(data.Data);
+                _this90.PlaceList = data.Data; // console.log(data.Data);
               }
             }
           });
@@ -37650,30 +38158,30 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "addToFavt",
         value: function addToFavt(event, id) {
-          var _this88 = this;
+          var _this91 = this;
 
           this.accService.addFavoriteTrip(id).subscribe(function (data) {
             if (data.Status === true) {
-              _this88.toastr.success(data.Message, 'Success!');
+              _this91.toastr.success(data.Message, 'Success!');
 
               event.target.remove();
 
-              _this88.getAllTrips();
+              _this91.getAllTrips();
             } else {
-              _this88.toastr.error(data.Message, 'Error!');
+              _this91.toastr.error(data.Message, 'Error!');
             }
           }, function (err) {});
         }
       }, {
         key: "getAllTripCategories",
         value: function getAllTripCategories() {
-          var _this89 = this;
+          var _this92 = this;
 
           this.tripSerivce.GetTripCategories().subscribe(function (data) {
             // console.log(data.Data);
             if (data) {
               if (data.Status) {
-                _this89.TripCategories = data.Data; //  this.tripModalList = data.Data;
+                _this92.TripCategories = data.Data; //  this.tripModalList = data.Data;
                 // console.log('categories: ' + data.Data);
               }
             }
@@ -37811,14 +38319,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getFilterTrips",
         value: function getFilterTrips() {
-          var _this90 = this;
+          var _this93 = this;
 
           this.TripList = this.TripListConstant;
           var filteredTrips = []; // console.log('from' + this.fromId)
 
           if (this.fromId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.FromVistId == _this90.fromId) return true;
+              if (trip.TripBasicInfo.FromVistId == _this93.fromId) return true;
             });
           }
 
@@ -37826,13 +38334,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             console.log(this.toId);
             this.TripList = this.TripList.filter(function (trip) {
               console.log(trip.TripBasicInfo.ToVistId);
-              if (trip.TripBasicInfo.ToVistId == _this90.toId) return true;
+              if (trip.TripBasicInfo.ToVistId == _this93.toId) return true;
             });
           }
 
           if (this.categoryId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.CategoriesId == _this90.categoryId) return true;
+              if (trip.TripBasicInfo.CategoriesId == _this93.categoryId) return true;
             });
           }
 
@@ -37862,19 +38370,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.rating) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.AvgStars) <= Number(_this90.rating)) return true;
+              if (Number(trip.AvgStars) <= Number(_this93.rating)) return true;
             });
           }
 
           if (this.title) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this90.title.toLocaleLowerCase())) return true;
+              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this93.title.toLocaleLowerCase())) return true;
             });
           }
 
           if (this.TripDays) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Duration) <= Number(_this90.TripDays)) return true;
+              if (Number(trip.TripBasicInfo.Duration) <= Number(_this93.TripDays)) return true;
             });
           }
 
@@ -37898,13 +38406,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.maxPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) <= Number(_this90.maxPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) <= Number(_this93.maxPrice)) return true;
             });
           }
 
           if (this.minPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) >= Number(_this90.minPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) >= Number(_this93.minPrice)) return true;
             });
           }
         }
@@ -38910,24 +39418,24 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllTrips",
         value: function getAllTrips() {
-          var _this91 = this;
+          var _this94 = this;
 
           this.tripSerivce.GetLandingTrips(this.currentPage).subscribe(function (data) {
             if (data) {
               if (data.Status) {
                 // Always reset TripList and TripListConstant to avoid duplicates
-                if (_this91.currentPage === 1) {
-                  _this91.TripList = _toConsumableArray(data.Data);
-                  _this91.TripListConstant = _toConsumableArray(data.Data);
+                if (_this94.currentPage === 1) {
+                  _this94.TripList = _toConsumableArray(data.Data);
+                  _this94.TripListConstant = _toConsumableArray(data.Data);
                 } else {
-                  _this91.TripList = [].concat(_toConsumableArray(_this91.TripList), _toConsumableArray(data.Data));
-                  _this91.TripListConstant = [].concat(_toConsumableArray(_this91.TripListConstant), _toConsumableArray(data.Data));
+                  _this94.TripList = [].concat(_toConsumableArray(_this94.TripList), _toConsumableArray(data.Data));
+                  _this94.TripListConstant = [].concat(_toConsumableArray(_this94.TripListConstant), _toConsumableArray(data.Data));
                 }
 
-                _this91.currentPage = data.PageNo;
+                _this94.currentPage = data.PageNo;
 
-                _this91.TripList.map(function (trip) {
-                  trip.TripBasicInfo.Amount = _this91.UtilService.currencyConverter(_this91.globals.CURRENCY, trip.TripBasicInfo.Amount);
+                _this94.TripList.map(function (trip) {
+                  trip.TripBasicInfo.Amount = _this94.UtilService.currencyConverter(_this94.globals.CURRENCY, trip.TripBasicInfo.Amount);
                 });
               }
             }
@@ -38936,12 +39444,12 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getAllVisitPlace",
         value: function getAllVisitPlace() {
-          var _this92 = this;
+          var _this95 = this;
 
           this.tripSerivce.GetVisitPlaces().subscribe(function (data) {
             if (data) {
               if (data.Status) {
-                _this92.PlaceList = data.Data; // console.log(data.Data);
+                _this95.PlaceList = data.Data; // console.log(data.Data);
               }
             }
           });
@@ -38949,30 +39457,30 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "addToFavt",
         value: function addToFavt(event, id) {
-          var _this93 = this;
+          var _this96 = this;
 
           this.accService.addFavoriteTrip(id).subscribe(function (data) {
             if (data.Status === true) {
-              _this93.toastr.success(data.Message, 'Success!');
+              _this96.toastr.success(data.Message, 'Success!');
 
               event.target.remove();
 
-              _this93.getAllTrips();
+              _this96.getAllTrips();
             } else {
-              _this93.toastr.error(data.Message, 'Error!');
+              _this96.toastr.error(data.Message, 'Error!');
             }
           }, function (err) {});
         }
       }, {
         key: "getAllTripCategories",
         value: function getAllTripCategories() {
-          var _this94 = this;
+          var _this97 = this;
 
           this.tripSerivce.GetTripCategories().subscribe(function (data) {
             // console.log(data.Data);
             if (data) {
               if (data.Status) {
-                _this94.TripCategories = data.Data; //  this.tripModalList = data.Data;
+                _this97.TripCategories = data.Data; //  this.tripModalList = data.Data;
                 // console.log('categories: ' + data.Data);
               }
             }
@@ -39110,14 +39618,14 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
       }, {
         key: "getFilterTrips",
         value: function getFilterTrips() {
-          var _this95 = this;
+          var _this98 = this;
 
           this.TripList = this.TripListConstant;
           var filteredTrips = []; // console.log('from' + this.fromId)
 
           if (this.fromId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.FromVistId == _this95.fromId) return true;
+              if (trip.TripBasicInfo.FromVistId == _this98.fromId) return true;
             });
           }
 
@@ -39125,13 +39633,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
             console.log(this.toId);
             this.TripList = this.TripList.filter(function (trip) {
               console.log(trip.TripBasicInfo.ToVistId);
-              if (trip.TripBasicInfo.ToVistId == _this95.toId) return true;
+              if (trip.TripBasicInfo.ToVistId == _this98.toId) return true;
             });
           }
 
           if (this.categoryId) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.CategoriesId == _this95.categoryId) return true;
+              if (trip.TripBasicInfo.CategoriesId == _this98.categoryId) return true;
             });
           }
 
@@ -39161,19 +39669,19 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.rating) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.AvgStars) <= Number(_this95.rating)) return true;
+              if (Number(trip.AvgStars) <= Number(_this98.rating)) return true;
             });
           }
 
           if (this.title) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this95.title.toLocaleLowerCase())) return true;
+              if (trip.TripBasicInfo.ToPlaceName.toLocaleLowerCase().includes(_this98.title.toLocaleLowerCase())) return true;
             });
           }
 
           if (this.TripDays) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Duration) <= Number(_this95.TripDays)) return true;
+              if (Number(trip.TripBasicInfo.Duration) <= Number(_this98.TripDays)) return true;
             });
           }
 
@@ -39197,13 +39705,13 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
 
           if (this.maxPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) <= Number(_this95.maxPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) <= Number(_this98.maxPrice)) return true;
             });
           }
 
           if (this.minPrice) {
             this.TripList = this.TripList.filter(function (trip) {
-              if (Number(trip.TripBasicInfo.Amount) >= Number(_this95.minPrice)) return true;
+              if (Number(trip.TripBasicInfo.Amount) >= Number(_this98.minPrice)) return true;
             });
           }
         }
@@ -40072,7 +40580,7 @@ function _classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Can
     var environment = {
       production: false,
       // DomainUrl: 'http://localhost:54593/api/',
-      //domainToken: 'http://localhost:54593/',
+      // domainToken: 'http://localhost:54593/',
       ImageSource: "https://services.tripjero.com",
       DomainUrl: "https://services.tripjero.com/api/",
       domainToken: "https://services.tripjero.com/",
