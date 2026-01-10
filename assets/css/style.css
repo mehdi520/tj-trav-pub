@@ -1891,7 +1891,7 @@ input::placeholder {
 
 .banner {
   background-image: url(../img/banner/westwind-air-service-C0dSvpljHcI-unsplash.png);
-  height: 310px;
+  height: 400px !important;
 
   background-repeat: no-repeat;
   background-size: cover;
@@ -2711,8 +2711,7 @@ element.style {}
 /* ----------------------------------------Overview-trips-page-styling */
 .overview-banner {
   background-image: url(../img/revamp/detail-banner.png);
-  /* height: 310px; */
-
+  height: 400px;
   background-repeat: no-repeat;
   background-size: cover;
   width: 100%;
@@ -3555,6 +3554,7 @@ th {
 
 .custom-input-detail {
   padding: 25px;
+  height: auto;
   background-color: #FBFBFB;
   box-shadow: 0 4px 8px rgba(165, 164, 164, 0.25), 0 3px 15px rgba(148, 144, 144, 0.22);
 }
@@ -5558,7 +5558,7 @@ section.overview-banner.jero-inner-detail-banner .jero-trip-operator .textual-de
 section.overview-banner.jero-inner-detail-banner .wrap-to-frm-detail {
   display: flex;
   gap: 15px;
-  margin: 0 0 20px;
+  margin: 0 0 5px;
 }
 
 section.overview-banner.jero-inner-detail-banner .wrap-to-frm-detail span {
@@ -5573,7 +5573,6 @@ section.overview-banner.jero-inner-detail-banner .wrap-to-frm-detail span {
 
 section.overview-banner.jero-inner-detail-banner .wrap-to-frm-detail span i {
   color: #00A991;
-  margin: 0 10px 0 0;
 }
 
 section.overview-banner.jero-inner-detail-banner .banner-inner-content {
@@ -5587,7 +5586,7 @@ section.overview-banner.jero-inner-detail-banner .banner-inner-content {
 section.overview-banner.jero-inner-detail-banner .price-banner-part {
   position: relative;
   width: 100%;
-  height: 100%;
+  height: 400px;
 }
 
 section.overview-banner.jero-inner-detail-banner .inner-banner.d-none-mobile {
